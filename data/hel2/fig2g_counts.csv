@@ -1,0 +1,4 @@
+cutoff_A,wt,wt_ci_low,wt_ci_high,mutant,mutant_ci_low,mutant_ci_high
+3,0,0,5,0,0,3
+4,6,6,26,0,0,15
+5,22,23,51,3,3,31

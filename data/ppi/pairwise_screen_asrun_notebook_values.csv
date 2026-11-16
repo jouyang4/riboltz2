@@ -1,0 +1,33 @@
+key,value,cell_index,cell_title,occurrence,stdout_line
+n_sequences_embedded,4871,6,1c.,0,Total sequences available for embedding: 4871
+n_features,3853,11,3b.,0,Pairwise feature dimension: 3853
+n_records,3160,12,3c.,0,[dataset] records: 3160
+n_pos,572,12,3c.,0,[dataset] positives: 572
+n_neg,2588,12,3c.,0,[dataset] negatives: 2588
+n_baits,215,12,3c.,0,[dataset] unique baits: 215
+n_clusters,4252,12,3c.,0,"[folds] 4252 clusters → sizes [975, 974, 974, 974, 974]"
+fold1_roc_auc,0.9228803866587958,14,3e.,0,ROC-AUC = 0.9228803866587958
+fold2_roc_auc,0.9146629898711354,14,3e.,1,ROC-AUC = 0.9146629898711354
+fold3_roc_auc,0.8879989703785838,14,3e.,2,ROC-AUC = 0.8879989703785838
+fold4_roc_auc,0.9206292710706151,14,3e.,3,ROC-AUC = 0.9206292710706151
+fold5_roc_auc,0.9102460393513621,14,3e.,4,ROC-AUC = 0.9102460393513621
+pooled_roc_auc,0.9029479380032885,14,3e.,5,ROC-AUC = 0.9029479380032885
+fold1_auprc,0.78957871387873,14,3e.,0,AUPRC   = 0.78957871387873
+fold2_auprc,0.8020099151017636,14,3e.,1,AUPRC   = 0.8020099151017636
+fold3_auprc,0.6869151676553598,14,3e.,2,AUPRC   = 0.6869151676553598
+fold4_auprc,0.6752044383108174,14,3e.,3,AUPRC   = 0.6752044383108174
+fold5_auprc,0.729105388896654,14,3e.,4,AUPRC   = 0.729105388896654
+pooled_auprc,0.723155386158241,14,3e.,5,AUPRC   = 0.723155386158241
+pooled_n_proteins,4871,14,3e.,0,"Pooled: 4871 proteins, 542 positives"
+pooled_n_positives,542,14,3e.,0,"Pooled: 4871 proteins, 542 positives"
+threshold_recall90_printed,0.038959,14,3e.,0,threshold  = 0.038959
+threshold_recall95_printed,0.016480,14,3e.,1,threshold  = 0.016480
+threshold_recall90,0.03895944818387604,15,3f.,0,"Thresholds: {'R>=0.90': 0.03895944818387604, 'R>=0.95': 0.016480427839946517}"
+threshold_recall95,0.016480427839946517,15,3f.,0,"Thresholds: {'R>=0.90': 0.03895944818387604, 'R>=0.95': 0.016480427839946517}"
+full_n_records,3160,15,3f.,0,"Full pairwise dataset: (3160, 3853)  pos=572  neg=2588"
+proteome_n_screened,4403,17,4a.,0,Total screened:       4403
+proteome_n_hits_recall90,1262,17,4a.,0,Predicted hits:       1262 (28.7%)
+proteome_n_hits_recall95,1799,17,4a.,1,Predicted hits:       1799 (40.9%)
+yome_heuristic_n_hits_recall90,495,17,4a.,0,Y-ome hits:           495 / 1772
+yome_heuristic_n_hits_recall95,737,17,4a.,1,Y-ome hits:           737 / 1772
+yome_heuristic_n_screened,1772,17,4a.,0,Y-ome hits:           495 / 1772

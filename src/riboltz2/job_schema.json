@@ -1,0 +1,496 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": true,
+ "properties": {
+  "version": {
+   "type": "integer"
+  },
+  "settings": {
+   "type": "object",
+   "additionalProperties": true,
+   "properties": {
+    "hard_clamp": {
+     "type": "boolean"
+    },
+    "n_iterations": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "n_seeds": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "sampling_steps": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "target_atom_cap": {
+     "type": "integer",
+     "minimum": 1000
+    }
+   }
+  },
+  "jobs": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/job"
+   }
+  }
+ },
+ "required": [
+  "jobs"
+ ],
+ "$defs": {
+  "job": {
+   "type": "object",
+   "additionalProperties": true,
+   "properties": {
+    "run_id": {
+     "type": "string",
+     "pattern": "^[A-Za-z0-9_.-]+$"
+    },
+    "preset": {
+     "type": "string"
+    },
+    "binder_id": {
+     "type": "string",
+     "default": "E",
+     "minLength": 1
+    },
+    "binder_name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "binder_uniprot": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "binder_sequence": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "binder_mutations": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "position": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "position",
+       "to"
+      ]
+     }
+    },
+    "extra_free_proteins": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string"
+       },
+       "uniprot": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "sequence": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "sequence_source": {
+        "enum": [
+         "ubiquitin_unit"
+        ]
+       },
+       "mutations": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "position": {
+           "type": "integer",
+           "minimum": 1
+          },
+          "from": {
+           "type": "string"
+          },
+          "to": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "position",
+          "to"
+         ]
+        }
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    "template_rcsb": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "template_rcsb_candidates": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "template_path": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "anchor_name": {
+     "type": "string"
+    },
+    "anchor_uniprot": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "anchor_sequence": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "anchor_chain_ids": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "anchor_chain_count": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "anchor_include_range": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "anchor_alignment_min_identity": {
+     "type": "number"
+    },
+    "anchor_alignment_min_chain_coverage": {
+     "type": "number"
+    },
+    "anchor_alignment_min_uniprot_coverage": {
+     "type": "number"
+    },
+    "anchor_pocket_enabled": {
+     "type": "boolean"
+    },
+    "anchor_contact_uniprot_residues": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "integer"
+     }
+    },
+    "anchor_contact_orig_residues": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "integer"
+     }
+    },
+    "anchor_contact_template_residues": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "integer"
+     }
+    },
+    "lax_pocket_dist": {
+     "type": "number"
+    },
+    "pocket_force": {
+     "type": "boolean"
+    },
+    "pocket_constraints": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "binder": {
+        "type": "string"
+       },
+       "contacts": {
+        "type": "array",
+        "items": {
+         "type": "object"
+        },
+        "minItems": 1
+       },
+       "max_distance": {
+        "type": "number"
+       },
+       "force": {
+        "type": "boolean"
+       },
+       "min_contacts": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "contacts"
+      ]
+     }
+    },
+    "contact_constraints": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "site1": {
+        "type": "object"
+       },
+       "site2": {
+        "type": "object"
+       },
+       "pair_mode": {
+        "enum": [
+         "paired",
+         "all_by_all"
+        ]
+       },
+       "max_distance": {
+        "type": "number"
+       },
+       "force": {
+        "type": "boolean"
+       },
+       "skip_if_unresolved": {
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "site1",
+       "site2"
+      ]
+     }
+    },
+    "bond_constraints": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "atom1": {
+        "type": "object",
+        "required": [
+         "atom"
+        ]
+       },
+       "atom2": {
+        "type": "object",
+        "required": [
+         "atom"
+        ]
+       },
+       "companion_contact": {
+        "type": [
+         "object",
+         "null"
+        ],
+        "properties": {
+         "max_distance": {
+          "type": "number"
+         },
+         "force": {
+          "type": "boolean"
+         }
+        }
+       }
+      },
+      "required": [
+       "atom1",
+       "atom2"
+      ]
+     }
+    },
+    "force_include_chains": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "additionalProperties": {
+      "type": [
+       "null",
+       "array",
+       "object"
+      ]
+     }
+    },
+    "carve_center_chains": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "additionalProperties": {
+      "type": [
+       "null",
+       "array",
+       "object"
+      ]
+     }
+    },
+    "pocket_radius": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "iter_pocket_radius": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "radius_min": {
+     "type": "number"
+    },
+    "radius_step": {
+     "type": "number"
+    },
+    "radius_max_tries": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "target_atom_cap": {
+     "type": "integer",
+     "minimum": 1000
+    },
+    "hard_clamp": {
+     "type": "boolean"
+    },
+    "stamp_final": {
+     "type": "boolean"
+    },
+    "strict_template": {
+     "type": "boolean"
+    },
+    "clean_template": {
+     "type": "boolean"
+    },
+    "n_iterations": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "phase1_seed": {
+     "type": "integer"
+    },
+    "iter_seed": {
+     "type": "integer"
+    },
+    "n_seeds": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "seeds": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 1
+    },
+    "sampling_steps": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "recycling_steps": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "diffusion_samples": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "max_parallel_samples": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "free_init_near_anchor": {
+     "type": "boolean"
+    },
+    "fk_steering": {
+     "type": "boolean"
+    },
+    "physical_guidance_update": {
+     "type": "boolean"
+    },
+    "contact_guidance_update": {
+     "type": "boolean"
+    },
+    "num_particles": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   },
+   "anyOf": [
+    {
+     "required": [
+      "preset"
+     ]
+    },
+    {
+     "required": [
+      "binder_sequence"
+     ]
+    },
+    {
+     "required": [
+      "binder_uniprot"
+     ]
+    }
+   ]
+  }
+ }
+}

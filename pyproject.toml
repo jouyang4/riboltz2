@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riboltz2"
+version = "1.0.0"
+description = "RiBoltz2"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Jonathan R. Ouyang" }]
+dependencies = ["numpy", "pandas", "gemmi", "biopython", "pyyaml", "requests", "jsonschema", "scipy"]
+
+[project.optional-dependencies]
+predict = ["boltz[cuda]==2.2.1"]
+score = ["scikit-learn==1.6.1", "joblib", "freesasa", "scipy"]
+sites = ["scikit-learn==1.6.1", "joblib", "torch", "fair-esm"]
+analysis = ["scikit-learn==1.6.1", "joblib", "scipy", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/jouyang4/riboltz2"
+
+[project.scripts]
+riboltz2 = "riboltz2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+riboltz2 = ["*.json", "references/*.cif.gz"]

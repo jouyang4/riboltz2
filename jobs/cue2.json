@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "settings": {},
+ "jobs": [
+  {
+   "run_id": "cue2_rqcplus_wt_smr_mrna_bias",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT + bias",
+   "contact_constraints": [
+    {
+     "site1": {
+      "chain": "binder",
+      "residues": [
+       348,
+       350,
+       402
+      ]
+     },
+     "site2": {
+      "anchor_uniprot_residues": [
+       116,
+       117,
+       148
+      ]
+     },
+     "pair_mode": "paired",
+     "max_distance": 12.0,
+     "force": true
+    }
+   ],
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "stamp_final": true,
+   "strict_template": false,
+   "clean_template": false
+  },
+  {
+   "run_id": "cue2_rqcplus_wt",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT",
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "stamp_final": true,
+   "strict_template": false,
+   "clean_template": false
+  },
+  {
+   "run_id": "cue2_rqcplus_w122a",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2-W122A",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [
+    {
+     "position": 122,
+     "from": "W",
+     "to": "A"
+    }
+   ],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "W122A",
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "stamp_final": true,
+   "strict_template": false,
+   "clean_template": false
+  },
+  {
+   "run_id": "cue2_rqcplus_wt_es10_clamp",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT + eS10 clamp",
+   "contact_constraints": [
+    {
+     "site1": {
+      "chain": "binder",
+      "residues": [
+       122,
+       152
+      ]
+     },
+     "site2": {
+      "orig_chain": "Cb",
+      "orig_chain_candidates": [
+       "Cb"
+      ],
+      "motif_sequence": "HI",
+      "motif_orig_residue_hint": [
+       85,
+       86
+      ]
+     },
+     "pair_mode": "all_by_all",
+     "max_distance": 5.0,
+     "force": true,
+     "skip_if_unresolved": true
+    }
+   ],
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "stamp_final": true,
+   "strict_template": false,
+   "clean_template": false
+  },
+  {
+   "run_id": "cue2_rqcminus_wt_ubiquitinated_es7",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null,
+    "Ub": {
+     "range": [
+      63,
+      103
+     ]
+    }
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Ub1",
+     "name": "Ub1",
+     "uniprot": "P0CG63",
+     "sequence_source": "ubiquitin_unit",
+     "mutations": []
+    },
+    {
+     "id": "Ub2",
+     "name": "Ub2",
+     "uniprot": "P0CG63",
+     "sequence_source": "ubiquitin_unit",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-minus",
+   "rqc_state": "RQC-minus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT RQC-minus",
+   "carve_center_chains": {
+    "Ab": null,
+    "Ub": {
+     "range": [
+      63,
+      103
+     ]
+    }
+   },
+   "bond_constraints": [
+    {
+     "atom1": {
+      "orig_chain": "Ub",
+      "orig_residue_candidates": [
+       83,
+       84,
+       72,
+       76
+      ],
+      "resname": "LYS",
+      "orig_residue_window": [
+       70,
+       100
+      ],
+      "atom": "NZ"
+     },
+     "atom2": {
+      "chain": "Ub1",
+      "residue": "last",
+      "atom": "C"
+     },
+     "companion_contact": {
+      "max_distance": 3.0,
+      "force": true
+     }
+    },
+    {
+     "atom1": {
+      "chain": "Ub1",
+      "residue": 63,
+      "atom": "NZ"
+     },
+     "atom2": {
+      "chain": "Ub2",
+      "residue": "last",
+      "atom": "C"
+     },
+     "companion_contact": {
+      "max_distance": 3.0,
+      "force": true
+     }
+    }
+   ],
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "stamp_final": true,
+   "strict_template": false,
+   "clean_template": false
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"map": "EMD-13952 emd_13952_additional_2.map", "tool": "ChimeraX 1.12 fitmap resolution 6 metric correlation shift rotate", "models": {"7QG8": {"mean_shift_A": 0.760, "max_shift_A": 1.663, "rotation_deg": 0.457, "correlation": 0.8981}, "7QGH": {"mean_shift_A": 0.629, "max_shift_A": 1.206, "rotation_deg": 0.294, "correlation": 0.8825}}, "applied": false}

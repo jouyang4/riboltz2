@@ -1,0 +1,45 @@
+model,feature,label,family,permutation_importance,rank
+v4_2,rosetta_dG_per_res,ΔG per residue,Rosetta,0.0812,1
+v4_2,rosetta_dSASA,ΔSASA (Rosetta),Rosetta,0.0293,2
+v4_2,rosetta_nres_total,interface residues (Rosetta),Rosetta,0.0154,3
+v4_2,rosetta_total_hbond_E,H-bond energy,Rosetta,0.0153,4
+v4_2,rosetta_dG,ΔG,Rosetta,0.0063,5
+v4_2,rosetta_delta_unsat,buried unsatisfied H-bonds,Rosetta,0.005,6
+v4_2,gap_distance_mean,"gap distance, mean",geometric,0.0042,7
+v4_2,rosetta_packstat,packstat,Rosetta,0.003,8
+v4_2,delta_sasa_target,"ΔSASA, target",geometric,0.0029,9
+v4_2,gap_distance_std,"gap distance, s.d.",geometric,0.0021,10
+v4_2,n_hbonds,H-bonds,geometric,0.0013,11
+v4_2,sc_approx,shape complementarity,geometric,0.0012,12
+v4_2,interface_planarity,planarity,geometric,0.0005,13
+v4_2,n_contacts_8A,"contacts, 8 Å",geometric,0.0002,14
+v4_2,delta_sasa_total,"ΔSASA, total",geometric,0.0002,14
+v4_2,n_salt_bridges,salt bridges,geometric,-0.0002,16
+v4_2,hydrophobic_fraction,hydrophobic fraction,geometric,-0.0003,17
+v4_2,n_if_res_receptor,"interface residues, receptor",geometric,-0.0004,18
+v4_2,n_contacts_12A,"contacts, 12 Å",geometric,-0.0006,19
+v4_2,n_if_res_target,"interface residues, target",geometric,-0.0007,20
+v4_2,clash_count,clashes,geometric,-0.0008,21
+v4_2,delta_sasa_receptor,"ΔSASA, receptor",geometric,-0.0009,22
+v5,rosetta_dG_per_res,ΔG per residue,Rosetta,0.2226,1
+v5,rosetta_dSASA,ΔSASA (Rosetta),Rosetta,0.0997,2
+v5,rosetta_nres_total,interface residues (Rosetta),Rosetta,0.0639,3
+v5,rosetta_dG,ΔG,Rosetta,0.0637,4
+v5,rosetta_total_hbond_E,H-bond energy,Rosetta,0.0461,5
+v5,gap_distance_mean,"gap distance, mean",geometric,0.0364,6
+v5,rosetta_delta_unsat,buried unsatisfied H-bonds,Rosetta,0.0245,7
+v5,gap_distance_std,"gap distance, s.d.",geometric,0.0196,8
+v5,rosetta_packstat,packstat,Rosetta,0.0108,9
+v5,delta_sasa_target,"ΔSASA, target",geometric,0.0091,10
+v5,delta_sasa_total,"ΔSASA, total",geometric,0.0058,11
+v5,clash_count,clashes,geometric,0.0058,11
+v5,sc_approx,shape complementarity,geometric,0.0056,13
+v5,interface_planarity,planarity,geometric,0.0049,14
+v5,n_hbonds,H-bonds,geometric,0.0044,15
+v5,n_if_res_target,"interface residues, target",geometric,0.0043,16
+v5,n_contacts_8A,"contacts, 8 Å",geometric,0.0037,17
+v5,n_contacts_12A,"contacts, 12 Å",geometric,0.0025,18
+v5,n_if_res_receptor,"interface residues, receptor",geometric,0.0024,19
+v5,n_salt_bridges,salt bridges,geometric,0.0021,20
+v5,delta_sasa_receptor,"ΔSASA, receptor",geometric,0.0007,21
+v5,hydrophobic_fraction,hydrophobic fraction,geometric,-0.0004,22

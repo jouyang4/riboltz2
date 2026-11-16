@@ -1,0 +1,427 @@
+{
+ "benchmark.n_candidates": {
+  "paper": 2681
+ },
+ "benchmark.n_structures": {
+  "paper": 675
+ },
+ "benchmark.n_uniprot": {
+  "paper": 246
+ },
+ "benchmark.tm_score.median": {
+  "paper": 0.75,
+  "tol": 0.005
+ },
+ "benchmark.tm_score.pct_ge_0.7": {
+  "paper": 56,
+  "tol": 0.5
+ },
+ "benchmark.tm_score.pct_ge_0.5": {
+  "paper": 68,
+  "tol": 0.5
+ },
+ "benchmark.ligand_rmsd.median.L_ref_gt_30": {
+  "paper": 3.7,
+  "tol": 0.05
+ },
+ "benchmark.irmsd.median": {
+  "paper": 2.3,
+  "tol": 0.05
+ },
+ "benchmark.fnat.median": {
+  "paper": 0.65,
+  "tol": 0.005
+ },
+ "benchmark.dockq.median.L_ref_gt_30": {
+  "paper": 0.6,
+  "tol": 0.005
+ },
+ "benchmark.dockq.pct_gt_0.23": {
+  "paper": 77,
+  "tol": 0.5
+ },
+ "hel2.n_seeds.wt": {
+  "paper": 10
+ },
+ "hel2.n_seeds.lpxg": {
+  "paper": 10
+ },
+ "hel2.lpxg.substitutions": {
+  "paper": [
+   "L462G;L501G;L576G"
+  ]
+ },
+ "fig2g.wt.n_residues_all_seeds.3A": {
+  "paper": 0
+ },
+ "fig2g.table.wt.3A": {
+  "paper": 0
+ },
+ "fig2g.wt.n_residues_all_seeds.4A": {
+  "paper": 6
+ },
+ "fig2g.table.wt.4A": {
+  "paper": 6
+ },
+ "fig2g.wt.n_residues_all_seeds.5A": {
+  "paper": 22
+ },
+ "fig2g.table.wt.5A": {
+  "paper": 22
+ },
+ "fig2b.core_equals_definition": {
+  "paper": true
+ },
+ "fig2b.n_rows": {
+  "paper": 626
+ },
+ "fig2b.n_rows_equal_table": {
+  "paper": 626
+ },
+ "fig3f.n_poses": {
+  "paper": 100
+ },
+ "fig3f.mrna.WT_vs_W122_F152.star": {
+  "paper": "*"
+ },
+ "fig3f.mrna.WT_vs_W122A.star": {
+  "paper": "n.s."
+ },
+ "fig3f.mrna.W122_F152_vs_W122A.star": {
+  "paper": "**"
+ },
+ "fig3f.clamp.WT_vs_SMR_mRNA.star": {
+  "paper": "*"
+ },
+ "fig3f.clamp.WT_vs_W122A.star": {
+  "paper": "*"
+ },
+ "fig3f.clamp.SMR_mRNA_vs_W122A.star": {
+  "paper": "***"
+ },
+ "fig5b.n_structures": {
+  "paper": 1207
+ },
+ "fig5b.n_positives": {
+  "paper": 472
+ },
+ "fig5b.n_easy_negatives": {
+  "paper": 533
+ },
+ "fig5b.n_hard_negatives": {
+  "paper": 202
+ },
+ "fig5c.true_positives": {
+  "paper": 389
+ },
+ "fig5c.true_negatives": {
+  "paper": 661
+ },
+ "fig5c.false_positives": {
+  "paper": 74
+ },
+ "fig5c.false_negatives": {
+  "paper": 83
+ },
+ "fig5d.auroc": {
+  "paper": 0.925,
+  "tol": 0.0005
+ },
+ "fig5d.auprc": {
+  "paper": 0.874,
+  "tol": 0.0005
+ },
+ "fig5e.r2": {
+  "paper": 0.616,
+  "tol": 0.0005
+ },
+ "fig5e.spearman": {
+  "paper": 0.763,
+  "tol": 0.0005
+ },
+ "methods.classifier.n_groups": {
+  "paper": 232
+ },
+ "methods.classifier.auroc": {
+  "paper": 0.927,
+  "tol": 0.0005
+ },
+ "methods.classifier.auprc": {
+  "paper": 0.885,
+  "tol": 0.0005
+ },
+ "methods.classifier.precision_top_2pct": {
+  "paper": 1.0
+ },
+ "methods.classifier_top10.auroc": {
+  "paper": 0.93,
+  "tol": 0.0005
+ },
+ "methods.classifier_top10.auprc": {
+  "paper": 0.887,
+  "tol": 0.0005
+ },
+ "methods.regressor.n_zero": {
+  "paper": 541
+ },
+ "methods.regressor.n_between_0_and_0.4": {
+  "paper": 194
+ },
+ "methods.regressor.n_ge_0.4": {
+  "paper": 472
+ },
+ "fig5a.ranker.n_candidates": {
+  "paper": 54
+ },
+ "fig5a.ranker.pct_top_1": {
+  "paper": 34,
+  "tol": 1.0
+ },
+ "fig5a.ranker.pct_top_3": {
+  "paper": 50,
+  "tol": 1.0
+ },
+ "fig5a.ranker.pct_top_5": {
+  "paper": 52,
+  "tol": 1.0
+ },
+ "fig5a.ranker.pct_top_10": {
+  "paper": 66,
+  "tol": 1.0
+ },
+ "methods.pairwise.n_baits": {
+  "paper": 215
+ },
+ "methods.pairwise.n_records": {
+  "paper": 3160
+ },
+ "methods.pairwise.n_pos": {
+  "paper": 572
+ },
+ "methods.pairwise.n_neg": {
+  "paper": 2588
+ },
+ "methods.pairwise.n_features": {
+  "paper": 3853
+ },
+ "methods.pairwise.pooled_roc_auc": {
+  "paper": 0.903,
+  "tol": 0.0005
+ },
+ "methods.pairwise.pooled_auprc": {
+  "paper": 0.723,
+  "tol": 0.0005
+ },
+ "methods.pairwise.threshold_recall90": {
+  "paper": 0.038959,
+  "tol": 5e-07
+ },
+ "methods.pairwise.threshold_recall95": {
+  "paper": 0.01648,
+  "tol": 5e-07
+ },
+ "yome.n_proteins": {
+  "paper": 230
+ },
+ "table1.n_rows": {
+  "paper": 15
+ },
+ "table1.01.uniprot": {
+  "paper": "P23305"
+ },
+ "table1.01.prob": {
+  "paper": 0.955,
+  "tol": 0.0015
+ },
+ "table1.01.ptm": {
+  "paper": 0.817,
+  "tol": 0.0015
+ },
+ "table1.02.uniprot": {
+  "paper": "P30852"
+ },
+ "table1.02.prob": {
+  "paper": 0.948,
+  "tol": 0.0015
+ },
+ "table1.02.ptm": {
+  "paper": 0.743,
+  "tol": 0.0015
+ },
+ "table1.03.uniprot": {
+  "paper": "P76505"
+ },
+ "table1.03.prob": {
+  "paper": 0.943,
+  "tol": 0.0015
+ },
+ "table1.03.ptm": {
+  "paper": 0.79,
+  "tol": 0.0015
+ },
+ "table1.04.uniprot": {
+  "paper": "P37627"
+ },
+ "table1.04.prob": {
+  "paper": 0.939,
+  "tol": 0.0015
+ },
+ "table1.04.ptm": {
+  "paper": 0.755,
+  "tol": 0.0015
+ },
+ "table1.05.uniprot": {
+  "paper": "P0ADN0"
+ },
+ "table1.05.prob": {
+  "paper": 0.879,
+  "tol": 0.0015
+ },
+ "table1.05.ptm": {
+  "paper": 0.798,
+  "tol": 0.0015
+ },
+ "table1.06.uniprot": {
+  "paper": "P77381"
+ },
+ "table1.06.prob": {
+  "paper": 0.873,
+  "tol": 0.0015
+ },
+ "table1.06.ptm": {
+  "paper": 0.745,
+  "tol": 0.0015
+ },
+ "table1.07.uniprot": {
+  "paper": "Q46861"
+ },
+ "table1.07.prob": {
+  "paper": 0.852,
+  "tol": 0.0015
+ },
+ "table1.07.ptm": {
+  "paper": 0.725,
+  "tol": 0.0015
+ },
+ "table1.08.uniprot": {
+  "paper": "P28915"
+ },
+ "table1.08.prob": {
+  "paper": 0.828,
+  "tol": 0.0015
+ },
+ "table1.08.ptm": {
+  "paper": 0.737,
+  "tol": 0.0015
+ },
+ "table1.09.uniprot": {
+  "paper": "P39902"
+ },
+ "table1.09.prob": {
+  "paper": 0.825,
+  "tol": 0.0015
+ },
+ "table1.09.ptm": {
+  "paper": 0.673,
+  "tol": 0.0015
+ },
+ "table1.10.uniprot": {
+  "paper": "P37348"
+ },
+ "table1.10.prob": {
+  "paper": 0.823,
+  "tol": 0.0015
+ },
+ "table1.10.ptm": {
+  "paper": 0.605,
+  "tol": 0.0015
+ },
+ "table1.11.uniprot": {
+  "paper": "P77301"
+ },
+ "table1.11.prob": {
+  "paper": 0.808,
+  "tol": 0.0015
+ },
+ "table1.11.ptm": {
+  "paper": 0.737,
+  "tol": 0.0015
+ },
+ "table1.12.uniprot": {
+  "paper": "P41039"
+ },
+ "table1.12.prob": {
+  "paper": 0.803,
+  "tol": 0.0015
+ },
+ "table1.12.ptm": {
+  "paper": 0.641,
+  "tol": 0.0015
+ },
+ "table1.13.uniprot": {
+  "paper": "P0A9K3"
+ },
+ "table1.13.prob": {
+  "paper": 0.793,
+  "tol": 0.0015
+ },
+ "table1.13.ptm": {
+  "paper": 0.64,
+  "tol": 0.0015
+ },
+ "table1.14.uniprot": {
+  "paper": "P36677"
+ },
+ "table1.14.prob": {
+  "paper": 0.791,
+  "tol": 0.0015
+ },
+ "table1.14.ptm": {
+  "paper": 0.659,
+  "tol": 0.0015
+ },
+ "table1.15.uniprot": {
+  "paper": "P31443"
+ },
+ "table1.15.prob": {
+  "paper": 0.771,
+  "tol": 0.0015
+ },
+ "table1.15.ptm": {
+  "paper": 0.703,
+  "tol": 0.0015
+ },
+ "fig2c.blade_counts.LPSL": {
+  "paper": [
+   0,
+   0,
+   4,
+   1,
+   1,
+   2,
+   0
+  ]
+ },
+ "fig2c.blade_counts.LPTL": {
+  "paper": [
+   1,
+   0,
+   5,
+   2,
+   2,
+   0,
+   0
+  ]
+ },
+ "fig2c.blade_counts.LPQL": {
+  "paper": [
+   0,
+   1,
+   8,
+   1,
+   2,
+   1,
+   0
+  ]
+ }
+}

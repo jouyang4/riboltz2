@@ -1,0 +1,949 @@
+{
+ "default_settings": {
+  "binder_id": "E",
+  "binder_mutations": [],
+  "hard_clamp": true,
+  "lax_pocket_dist": 20.0,
+  "pocket_force": false,
+  "pocket_radius": 20.0,
+  "iter_pocket_radius": 15.0,
+  "radius_min": 8.0,
+  "radius_step": 1.0,
+  "radius_max_tries": 8,
+  "target_atom_cap": 18000,
+  "n_iterations": 3,
+  "phase1_seed": 42,
+  "iter_seed": 42,
+  "n_seeds": 10,
+  "seeds": [
+   42,
+   123,
+   456,
+   789,
+   1024,
+   2048,
+   3333,
+   5555,
+   7777,
+   9999
+  ],
+  "sampling_steps": 500,
+  "recycling_steps": 3,
+  "diffusion_samples": 1,
+  "max_parallel_samples": 1,
+  "free_init_near_anchor": false,
+  "fk_steering": true,
+  "physical_guidance_update": true,
+  "contact_guidance_update": true,
+  "num_particles": null,
+  "anchor_alignment_min_identity": 0.65,
+  "anchor_alignment_min_chain_coverage": 0.5,
+  "anchor_alignment_min_uniprot_coverage": 0.5,
+  "anchor_chain_count": 1,
+  "anchor_include_range": null,
+  "anchor_pocket_enabled": true,
+  "stamp_final": true,
+  "strict_template": false,
+  "clean_template": false
+ },
+ "presets": {
+  "hel2_disome_6i7o": {
+   "run_id": "hel2_disome_6i7o",
+   "binder_id": "Hel2",
+   "binder_name": "Hel2",
+   "binder_uniprot": "Q05580",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "Asc1/RACK1",
+   "anchor_uniprot": "P38011",
+   "anchor_sequence": null,
+   "anchor_chain_ids": [
+    "O",
+    "Ob"
+   ],
+   "anchor_chain_count": 2,
+   "anchor_include_range": null,
+   "anchor_contact_uniprot_residues": null,
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "pocket_constraints": [
+    {
+     "binder": "binder",
+     "contacts": [
+      {
+       "orig_chain": "O",
+       "orig_residues": [
+        229,
+        230
+       ]
+      },
+      {
+       "orig_chain": "Ob",
+       "orig_residues": [
+        185,
+        186
+       ]
+      }
+     ],
+     "max_distance": 15.0,
+     "force": false
+    }
+   ],
+   "pocket_radius": 20.0,
+   "radius_max_tries": 1,
+   "hard_clamp": true,
+   "n_iterations": 0,
+   "phase1_seed": 42,
+   "n_seeds": 10,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999
+   ],
+   "sampling_steps": 500,
+   "recycling_steps": 5,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": false,
+   "physical_guidance_update": false,
+   "contact_guidance_update": true,
+   "num_particles": null
+  },
+  "hel2_lpxg_disome_6i7o": {
+   "run_id": "hel2_lpxg_disome_6i7o",
+   "binder_id": "Hel2",
+   "binder_name": "Hel2-L462G-L501G-L576G",
+   "binder_uniprot": "Q05580",
+   "binder_sequence": null,
+   "binder_mutations": [
+    {
+     "position": 462,
+     "from": "L",
+     "to": "G"
+    },
+    {
+     "position": 501,
+     "from": "L",
+     "to": "G"
+    },
+    {
+     "position": 576,
+     "from": "L",
+     "to": "G"
+    }
+   ],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "Asc1/RACK1",
+   "anchor_uniprot": "P38011",
+   "anchor_sequence": null,
+   "anchor_chain_ids": [
+    "O",
+    "Ob"
+   ],
+   "anchor_chain_count": 2,
+   "anchor_include_range": null,
+   "anchor_contact_uniprot_residues": null,
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "pocket_constraints": [
+    {
+     "binder": "binder",
+     "contacts": [
+      {
+       "orig_chain": "O",
+       "orig_residues": [
+        229,
+        230
+       ]
+      },
+      {
+       "orig_chain": "Ob",
+       "orig_residues": [
+        185,
+        186
+       ]
+      }
+     ],
+     "max_distance": 15.0,
+     "force": false
+    }
+   ],
+   "pocket_radius": 20.0,
+   "radius_max_tries": 1,
+   "hard_clamp": true,
+   "n_iterations": 0,
+   "phase1_seed": 42,
+   "n_seeds": 10,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999
+   ],
+   "sampling_steps": 500,
+   "recycling_steps": 5,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": false,
+   "physical_guidance_update": false,
+   "contact_guidance_update": true,
+   "num_particles": null
+  },
+  "eif2a_40s_7r4x": {
+   "run_id": "eif2a_40s_7r4x",
+   "template_rcsb": "7R4X",
+   "template_rcsb_candidates": [
+    "7R4X",
+    "5VYC",
+    "7TQL"
+   ],
+   "binder_id": "E",
+   "binder_name": "eIF2A",
+   "binder_uniprot": "Q9BY44",
+   "binder_sequence": null,
+   "anchor_name": "RPS3/uS3",
+   "anchor_uniprot": "P23396",
+   "anchor_sequence": null,
+   "anchor_chain_ids": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "hard_clamp": true,
+   "pocket_radius": 25.0,
+   "iter_pocket_radius": 20.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 1,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 3,
+   "seeds": [
+    42,
+    123,
+    456
+   ]
+  },
+  "cue2_rqcplus_wt_smr_mrna_bias": {
+   "run_id": "cue2_rqcplus_wt_smr_mrna_bias",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT + bias",
+   "contact_constraints": [
+    {
+     "site1": {
+      "chain": "binder",
+      "residues": [
+       348,
+       350,
+       402
+      ]
+     },
+     "site2": {
+      "anchor_uniprot_residues": [
+       116,
+       117,
+       148
+      ]
+     },
+     "pair_mode": "paired",
+     "max_distance": 12.0,
+     "force": true
+    }
+   ]
+  },
+  "cue2_rqcplus_wt": {
+   "run_id": "cue2_rqcplus_wt",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT"
+  },
+  "cue2_rqcplus_w122a": {
+   "run_id": "cue2_rqcplus_w122a",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2-W122A",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [
+    {
+     "position": 122,
+     "from": "W",
+     "to": "A"
+    }
+   ],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "W122A"
+  },
+  "cue2_rqcplus_wt_es10_clamp": {
+   "run_id": "cue2_rqcplus_wt_es10_clamp",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Mbf1",
+     "name": "Mbf1",
+     "uniprot": "O14467",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-plus",
+   "rqc_state": "RQC-plus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT + eS10 clamp",
+   "contact_constraints": [
+    {
+     "site1": {
+      "chain": "binder",
+      "residues": [
+       122,
+       152
+      ]
+     },
+     "site2": {
+      "orig_chain": "Cb",
+      "orig_chain_candidates": [
+       "Cb"
+      ],
+      "motif_sequence": "HI",
+      "motif_orig_residue_hint": [
+       85,
+       86
+      ]
+     },
+     "pair_mode": "all_by_all",
+     "max_distance": 5.0,
+     "force": true,
+     "skip_if_unresolved": true
+    }
+   ]
+  },
+  "cue2_rqcminus_wt_ubiquitinated_es7": {
+   "run_id": "cue2_rqcminus_wt_ubiquitinated_es7",
+   "binder_id": "Cue2",
+   "binder_name": "Cue2",
+   "binder_uniprot": "P36075",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "6I7O",
+   "template_rcsb_candidates": [
+    "6I7O"
+   ],
+   "anchor_name": "uS3/Rps3",
+   "anchor_uniprot": "P05750",
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": [
+    "Ab"
+   ],
+   "force_include_chains": {
+    "Cb": null,
+    "Ub": {
+     "range": [
+      63,
+      103
+     ]
+    }
+   },
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ],
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null,
+   "anchor_pocket_enabled": false,
+   "extra_free_proteins": [
+    {
+     "id": "Ub1",
+     "name": "Ub1",
+     "uniprot": "P0CG63",
+     "sequence_source": "ubiquitin_unit",
+     "mutations": []
+    },
+    {
+     "id": "Ub2",
+     "name": "Ub2",
+     "uniprot": "P0CG63",
+     "sequence_source": "ubiquitin_unit",
+     "mutations": []
+    }
+   ],
+   "condition_group": "RQC-minus",
+   "rqc_state": "RQC-minus",
+   "hard_clamp": true,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 20,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999,
+    1111,
+    2222,
+    4444,
+    6666,
+    8888,
+    10101,
+    12121,
+    14141,
+    16161,
+    18181
+   ],
+   "condition_label": "WT RQC-minus",
+   "carve_center_chains": {
+    "Ab": null,
+    "Ub": {
+     "range": [
+      63,
+      103
+     ]
+    }
+   },
+   "bond_constraints": [
+    {
+     "atom1": {
+      "orig_chain": "Ub",
+      "orig_residue_candidates": [
+       83,
+       84,
+       72,
+       76
+      ],
+      "resname": "LYS",
+      "orig_residue_window": [
+       70,
+       100
+      ],
+      "atom": "NZ"
+     },
+     "atom2": {
+      "chain": "Ub1",
+      "residue": "last",
+      "atom": "C"
+     },
+     "companion_contact": {
+      "max_distance": 3.0,
+      "force": true
+     }
+    },
+    {
+     "atom1": {
+      "chain": "Ub1",
+      "residue": 63,
+      "atom": "NZ"
+     },
+     "atom2": {
+      "chain": "Ub2",
+      "residue": "last",
+      "atom": "C"
+     },
+     "companion_contact": {
+      "max_distance": 3.0,
+      "force": true
+     }
+    }
+   ]
+  },
+  "ddx3x_us17_40s": {
+   "run_id": "ddx3x_us17_40s",
+   "binder_id": "E",
+   "binder_name": "DDX3X",
+   "binder_uniprot": "O00571",
+   "binder_sequence": null,
+   "template_rcsb": "7R4X",
+   "template_rcsb_candidates": [
+    "7R4X",
+    "5VYC",
+    "7TQL"
+   ],
+   "anchor_chain_count": 1,
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.65,
+   "anchor_alignment_min_chain_coverage": 0.5,
+   "anchor_alignment_min_uniprot_coverage": 0.5,
+   "anchor_chain_ids": null,
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "pocket_radius": 20.0,
+   "iter_pocket_radius": 15.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 8,
+   "target_atom_cap": 18000,
+   "n_iterations": 2,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": false,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null,
+   "n_seeds": 10,
+   "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024,
+    2048,
+    3333,
+    5555,
+    7777,
+    9999
+   ],
+   "hard_clamp": true,
+   "anchor_name": "RPS11/uS17",
+   "anchor_uniprot": "P62280",
+   "anchor_sequence": null,
+   "anchor_contact_uniprot_residues": null,
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": null
+  },
+  "yiga_us12_7k00": {
+   "run_id": "yiga_us12_7k00",
+   "binder_id": "E",
+   "binder_name": "yigA",
+   "binder_uniprot": "P23305",
+   "binder_sequence": null,
+   "binder_mutations": [],
+   "template_rcsb": "7K00",
+   "template_rcsb_candidates": [
+    "7K00"
+   ],
+   "anchor_name": "uS12",
+   "anchor_uniprot": null,
+   "anchor_sequence": null,
+   "anchor_chain_count": 1,
+   "anchor_chain_ids": [
+    "L"
+   ],
+   "anchor_include_range": null,
+   "anchor_alignment_min_identity": 0.0,
+   "anchor_alignment_min_chain_coverage": 0.0,
+   "anchor_alignment_min_uniprot_coverage": 0.0,
+   "anchor_contact_uniprot_residues": null,
+   "anchor_contact_orig_residues": null,
+   "anchor_contact_template_residues": [
+    44,
+    73,
+    102
+   ],
+   "lax_pocket_dist": 20.0,
+   "pocket_force": false,
+   "pocket_radius": 30.0,
+   "iter_pocket_radius": 30.0,
+   "radius_min": 8.0,
+   "radius_step": 1.0,
+   "radius_max_tries": 15,
+   "target_atom_cap": 19000,
+   "hard_clamp": true,
+   "n_iterations": 1,
+   "phase1_seed": 42,
+   "iter_seed": 42,
+   "n_seeds": 1,
+   "seeds": [
+    42
+   ],
+   "sampling_steps": 500,
+   "recycling_steps": 3,
+   "diffusion_samples": 1,
+   "max_parallel_samples": 1,
+   "free_init_near_anchor": true,
+   "fk_steering": true,
+   "physical_guidance_update": true,
+   "contact_guidance_update": true,
+   "num_particles": null
+  }
+ }
+}

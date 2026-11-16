@@ -1,0 +1,674 @@
+pdb_id,title,initial_release_date
+1HR0,CRYSTAL STRUCTURE OF INITIATION FACTOR IF1 BOUND TO THE 30S RIBOSOMAL SUBUNIT,2001-01-24
+1ML5,Structure of the E. coli ribosomal termination complex with release factor 2,2003-01-14
+1W2B,Trigger Factor ribosome binding domain in complex with 50S,2004-09-02
+2J28,MODEL OF E. COLI SRP BOUND TO 70S RNCS,2006-11-08
+2RDO,50S subunit with EF-G(GDPNP) and RRF bound,2008-03-04
+3J16,Models of ribosome-bound Dom34p and Rli1p and their ribosomal binding partners,2012-02-22
+3J80,CryoEM structure of 40S-eIF1-eIF1A preinitiation complex,2014-11-05
+3J8G,Electron cryo-microscopy structure of EngA bound with the 50S ribosomal subunit,2014-11-26
+3J9Z,Activation of GTP Hydrolysis in mRNA-tRNA Translocation by Elongation Factor G,2015-07-01
+3JA1,Activation of GTP Hydrolysis in mRNA-tRNA Translocation by Elongation Factor G,2015-07-01
+3JAM,CryoEM structure of 40S-eIF1A-eIF1 complex from yeast,2015-08-12
+3JBV,Mechanisms of Ribosome Stalling by SecM at Multiple Elongation Steps,2016-01-27
+3JCD,Structure of Escherichia coli EF4 in posttranslocational ribosomes (Post EF4),2016-01-13
+3JCE,Structure of Escherichia coli EF4 in pretranslocational ribosomes (Pre EF4),2016-01-13
+3JCJ,Structures of ribosome-bound initiation factor 2 reveal the mechanism of subunit association,2016-03-09
+3JCN,Structures of ribosome-bound initiation factor 2 reveal the mechanism of subunit association: Initiation Complex I,2016-03-09
+3JD5,Cryo-EM structure of the small subunit of the mammalian mitochondrial ribosome,2016-07-13
+4A2I,Cryo-electron Microscopy Structure of the 30S Subunit in Complex with the YjeQ Biogenesis Factor,2011-11-02
+4ADV,Structure of the E. coli methyltransferase KsgA bound to the E. coli 30S ribosomal subunit,2012-02-15
+4ADX,The Cryo-EM Structure of the Archaeal 50S Ribosomal Subunit in Complex with Initiation Factor 6,2012-02-08
+4BTS,THE CRYSTAL STRUCTURE OF THE EUKARYOTIC 40S RIBOSOMAL SUBUNIT IN COMPLEX WITH EIF1 AND EIF1A,2013-07-17
+4CSU,Cryo-EM structures of the 50S ribosome subunit bound with ObgE,2014-06-04
+4D61,Cryo-EM structures of ribosomal 80S complexes with termination factors and cricket paralysis virus IRES reveal the IRES in the translocated state,2015-03-04
+3J9W,Cryo-EM structure of the Bacillus subtilis MifM-stalled ribosome complex,2015-04-29
+2YKR,30S ribosomal subunit with RsgA bound in the presence of GMPPNP,2011-08-24
+4KZX,Rabbit 40S ribosomal subunit in complex with eIF1.,2013-07-24
+4KZY,Rabbit 40S ribosomal subunit in complex with eIF1 and eIF1A.,2013-07-24
+4KZZ,"Rabbit 40S ribosomal subunit in complex with mRNA, initiator tRNA and eIF1A",2013-07-24
+4OX9,Crystal structure of the aminoglycoside resistance methyltransferase NpmA bound to the 30S ribosomal subunit,2014-04-09
+4V4S,Crystal structure of the whole ribosomal complex.,2014-07-09
+4V54,Crystal structure of the bacterial ribosome from Escherichia coli in complex with ribosome recycling factor (RRF).,2014-07-09
+4V55,Crystal structure of the bacterial ribosome from Escherichia coli in complex with gentamicin and ribosome recycling factor (RRF).,2014-07-09
+4V5A,"Structure of the Ribosome Recycling Factor bound to the Thermus thermophilus 70S ribosome with mRNA, ASL-Phe and tRNA-fMet",2014-07-09
+4V5B,Structure of PDF binding helix in complex with the ribosome.,2014-07-09
+4V5E,Insights into translational termination from the structure of RF2 bound to the ribosome,2014-07-09
+4V5M,tRNA tranlocation on the 70S ribosome: the pre-translocational translocation intermediate TI(PRE),2014-07-09
+4V5N,tRNA translocation on the 70S ribosome: the post- translocational translocation intermediate TI(POST),2014-07-09
+4V5Y,Crystal structure of the bacterial ribosome from Escherichia coli in complex with paromomycin and ribosome recycling factor (RRF).,2014-07-09
+4V63,Structural basis for translation termination on the 70S ribosome.,2014-07-09
+4V67,Crystal structure of a translation termination complex formed with release factor RF2.,2014-07-09
+4V68,"T. thermophilus 70S ribosome in complex with mRNA, tRNAs and EF-Tu.GDP.kirromycin ternary complex, fitted to a 6.4 A Cryo-EM map.",2014-07-09
+4V69,Ternary complex-bound E.coli 70S ribosome.,2014-07-09
+4V6A,Structure of EF-P bound to the 70S ribosome.,2014-07-09
+4V6K,Structural insights into cognate vs. near-cognate discrimination during decoding.,2014-07-09
+4V6V,Tetracycline resistance protein Tet(O) bound to the ribosome,2014-07-09
+4V6W,Structure of the D. melanogaster 80S ribosome,2014-07-09
+4V6L,Structural insights into cognate vs. near-cognate discrimination during decoding.,2014-07-09
+4V5K,Structure of cytotoxic domain of colicin E3 bound to the 70S ribosome,2014-07-09
+4V4R,Crystal structure of the whole ribosomal complex.,2014-07-09
+4UY8,Molecular basis for the ribosome functioning as a L-tryptophan sensor - Cryo-EM structure of a TnaC stalled E.coli ribosome,2014-10-29
+4V6X,Structure of the human 80S ribosome,2014-07-09
+4V7B,Visualization of two tRNAs trapped in transit during EF-G-mediated translocation,2014-07-09
+4V7D,Structure of the Ribosome with Elongation Factor G Trapped in the Pre-Translocation State (pre-translocation 70S*tRNA*EF-G structure),2014-07-09
+4V7K,Structure of RelE nuclease bound to the 70S ribosome (postcleavage state),2014-07-09
+4V7P,Recognition of the amber stop codon by release factor RF1.,2014-07-09
+4V85,Crystal Structure of Release Factor RF3 Trapped in the GTP State on a Rotated Conformation of the Ribosome.,2014-07-09
+4V89,Crystal Structure of Release Factor RF3 Trapped in the GTP State on a Rotated Conformation of the Ribosome (without viomycin),2014-07-09
+4V8G,Crystal structure of RMF bound to the 70S ribosome.,2014-07-09
+4V8H,Crystal structure of HPF bound to the 70S ribosome.,2014-07-09
+4V8I,Crystal structure of YfiA bound to the 70S ribosome.,2014-07-09
+4V8P,T.thermophila 60S ribosomal subunit in complex with initiation factor 6.,2014-07-09
+4V8U,Crystal Structure of 70S Ribosome with Both Cognate tRNAs in the E and P Sites Representing an Authentic Elongation Complex.,2014-07-09
+4V8X,Structure of Thermus thermophilus ribosome,2014-07-09
+4V95,Crystal structure of YAEJ bound to the 70S ribosome,2014-07-09
+4V9C,Allosteric control of the ribosome by small-molecule antibiotics,2014-07-09
+4V9D,Structures of the bacterial ribosome in classical and hybrid states of tRNA binding,2014-07-09
+4V9N,Crystal structure of the 70S ribosome bound with the Q253P mutant of release factor RF2.,2014-07-09
+4V9O,Control of ribosomal subunit rotation by elongation factor G,2014-07-09
+4V9P,Control of ribosomal subunit rotation by elongation factor G,2014-07-09
+4W2E,Crystal structure of Elongation Factor 4 (EF4/LepA) bound to the Thermus thermophilus 70S ribosome,2014-10-01
+4W4G,Postcleavage state of 70S bound to HigB toxin and AAA (lysine) codon,2015-10-21
+4WOI,"4,5-linked aminoglycoside antibiotics regulate the bacterial ribosome by targeting dynamic conformational processes within intersubunit bridge B2",2015-08-05
+4WPO,Crystal structure of the Thermus thermophilus 70S ribosome in complex with elongation factor G in the pre-translocational state,2015-01-28
+4WQF,Crystal structure of the Thermus thermophilus 70S ribosome in complex with elongation factor G and fusidic acid in the post-translocational state,2015-01-28
+4WQU,Crystal structure of the Thermus thermophilus 70S ribosome in complex with elongation factor G trapped by the antibiotic dityromycin,2015-01-28
+4WQY,Crystal structure of the Thermus thermophilus 70S ribosome in complex with elongation factor G in the post-translocational state (without fusitic acid),2015-01-28
+4YPB,Precleavage 70S structure of the P. vulgaris HigB DeltaH92 toxin bound to the AAA codon,2015-10-21
+4YY3,30S ribosomal subunit- HigB complex,2016-07-06
+4YZV,Precleavage 70S structure of the P. vulgaris HigB deltaH92 toxin bound to the ACA codon,2015-10-21
+4ZSN,70S-wild-type HigB toxin complex bound to a AAA lysine codon,2016-09-07
+5A9Z,Complex of Thermous thermophilus ribosome bound to BipA-GDPCP,2015-10-14
+5AA0,Complex of Thermous thermophilus ribosome (A-and P-site tRNA) bound to BipA-GDPCP,2015-10-14
+5AFI,2.9A Structure of E. coli ribosome-EF-TU complex by cs-corrected cryo-EM,2015-03-11
+5AKA,EM structure of ribosome-SRP-FtsY complex in closed state,2015-03-25
+5ANC,Mechanism of eIF6 release from the nascent 60S ribosomal subunit,2015-10-21
+5CZP,70S termination complex containing E. coli RF2,2016-10-12
+5DFE,70S termination complex containing E. coli RF2,2016-10-12
+5DGE,Coping with proline stalling: structural basis of hypusine-induced protein synthesis by the eukaryotic ribosome,2017-01-25
+5F8K,Crystal structure of the Bac7(1-16) antimicrobial peptide bound to the Thermus thermophilus 70S ribosome,2016-02-03
+5FDU,Crystal structure of the Metalnikowin I antimicrobial peptide bound to the Thermus thermophilus 70S ribosome,2016-01-27
+5FDV,Crystal structure of the Pyrrhocoricin antimicrobial peptide bound to the Thermus thermophilus 70S ribosome,2016-01-27
+5GAF,RNC in complex with SRP,2016-02-03
+5GAG,RNC in complex with SRP-SR in the closed state,2016-01-27
+5GAH,RNC in complex with SRP with detached NG domain,2016-01-27
+5H5U,Mechanistic insights into the alternative translation termination by ArfA and RF2,2017-01-25
+5HAU,Crystal structure of antimicrobial peptide Bac7(1-19) bound to the Thermus thermophilus 70S ribosome,2016-04-06
+5HCP,Crystal structure of antimicrobial peptide Metalnikowin bound to the Thermus thermophilus 70S ribosome,2016-04-06
+5AN9,Mechanism of eIF6 release from the nascent 60S ribosomal subunit,2015-10-21
+5ADY,Cryo-EM structures of the 50S ribosome subunit bound with HflX,2015-10-14
+4Y4O,Crystal structure of the Thermus thermophilus 70S ribosome with rRNA modifications and bound to protein Y (YfiA) at 2.3A resolution,2015-03-18
+5HD1,Crystal structure of antimicrobial peptide Pyrrhocoricin bound to the Thermus thermophilus 70S ribosome,2016-04-06
+5IMQ,Structure of ribosome bound to cofactor at 3.8 angstrom resolution,2016-05-18
+5IMR,Structure of ribosome bound to cofactor at 5.7 angstrom resolution,2016-05-18
+5IQR,Structure of RelA bound to the 70S ribosome,2016-05-04
+5J30,Thermus thermophilus 70S termination complex containing E. coli RF1,2016-10-12
+5J3C,Thermus thermophilus 70S termination complex containing E. coli RF1,2016-10-12
+5J4D,E. coli release factor 1 bound to the 70S ribosome in response to a pseudouridylated stop codon,2016-05-18
+5J8B,Crystal structure of Elongation Factor 4 (EF-4/LepA) in complex with GDPCP bound to the Thermus thermophilus 70S ribosome,2016-05-25
+5JUO,"Saccharomyces cerevisiae 80S ribosome bound with elongation factor eEF2-GDP-sordarin and Taura Syndrome Virus IRES, Structure I (fully rotated 40S subunit)",2016-10-05
+5JUP,"Saccharomyces cerevisiae 80S ribosome bound with elongation factor eEF2-GDP-sordarin and Taura Syndrome Virus IRES, Structure II (mid-rotated 40S subunit)",2016-10-05
+5JUS,"Saccharomyces cerevisiae 80S ribosome bound with elongation factor eEF2-GDP-sordarin and Taura Syndrome Virus IRES, Structure III (mid-rotated 40S subunit)",2016-10-05
+5JUT,"Saccharomyces cerevisiae 80S ribosome bound with elongation factor eEF2-GDP-sordarin and Taura Syndrome Virus IRES, Structure IV (almost non-rotated 40S subunit)",2016-10-05
+5JUU,"Saccharomyces cerevisiae 80S ribosome bound with elongation factor eEF2-GDP-sordarin and Taura Syndrome Virus IRES, Structure V (least rotated 40S subunit)",2016-10-05
+5KCS,"Cryo-EM structure of the Escherichia coli 70S ribosome in complex with antibiotic Evernimycin, mRNA, TetM and P-site tRNA at 3.9A resolution",2016-08-17
+5KPV,Structure of RelA bound to ribosome in presence of A/R tRNA (Structure II),2016-09-28
+5KPW,Structure of RelA bound to ribosome in presence of A/R tRNA (Structure III),2016-09-28
+5KPX,Structure of RelA bound to ribosome in presence of A/R tRNA (Structure IV),2016-09-28
+5L3P,Cryo-EM structure of stringent response factor RelA bound to ErmCL-stalled ribosome complex,2016-07-20
+5LL6,Structure of the 40S ABCE1 post-splitting complex in ribosome recycling and translation initiation,2017-04-12
+5LMP,Structure of bacterial 30S-IF1-IF3-mRNA translation pre-initiation complex (state-1C),2016-10-05
+5LMQ,"Structure of bacterial 30S-IF1-IF3-mRNA-tRNA translation pre-initiation complex, open form (state-2A)",2016-10-05
+5LMR,Structure of bacterial 30S-IF1-IF3-mRNA-tRNA translation pre-initiation complex(state-2B),2016-10-05
+5LMO,Structure of bacterial 30S-IF1-IF3-mRNA translation pre-initiation complex (state-1B),2016-10-05
+5LMN,Structure of bacterial 30S-IF1-IF3-mRNA translation pre-initiation complex (state-1A),2016-10-05
+5KPS,Structure of RelA bound to ribosome in absence of A/R tRNA (Structure I),2016-09-28
+5LMS,Structure of bacterial 30S-IF1-IF3-mRNA-tRNA translation pre-initiation complex(state-2C),2016-10-05
+5LMT,Structure of bacterial 30S-IF1-IF3-mRNA-tRNA translation pre-initiation complex(state-3),2016-10-05
+5LMU,"Structure of bacterial 30S-IF3-mRNA-tRNA translation pre-initiation complex, closed form (state-4)",2016-10-05
+5LZB,Structure of SelB-Sec-tRNASec bound to the 70S ribosome in the initial binding state (IB),2016-11-23
+5LZC,Structure of SelB-Sec-tRNASec bound to the 70S ribosome in the codon reading state (CR),2016-11-23
+5LZD,Structure of SelB-Sec-tRNASec bound to the 70S ribosome in the GTPase activated state (GA),2016-11-23
+5M1J,Nonstop ribosomal complex bound with Dom34 and Hbs1,2017-01-18
+5MDV,Structure of ArfA and RF2 bound to the 70S ribosome (accommodated state),2016-12-14
+5MDW,Structure of ArfA(A18T) and RF2 bound to the 70S ribosome (pre-accommodated state),2016-12-14
+5MDY,Structure of ArfA and TtRF2 bound to the 70S ribosome (pre-accommodated state),2016-12-21
+5MEI,Crystal structure of Agelastatin A bound to the 80S ribosome,2017-06-28
+5MGP,Structural basis for ArfA-RF2 mediated translation termination on stop-codon lacking mRNAs,2016-12-14
+5MLC,Cryo-EM structure of the spinach chloroplast ribosome reveals the location of plastid-specific ribosomal proteins and extensions,2016-12-28
+5MMJ,Structure of the small subunit of the chloroplast ribosome,2017-01-11
+5MYJ,Structure of 70S ribosome from Lactococcus lactis,2017-10-11
+5ND8,Hibernating ribosome from Staphylococcus aureus (Unrotated state),2017-06-28
+5ND9,Hibernating ribosome from Staphylococcus aureus (Rotated state),2017-06-28
+5NDG,Crystal structure of geneticin (G418) bound to the yeast 80S ribosome,2017-12-13
+5NDV,Crystal structure of Paromomycin bound to the yeast 80S ribosome,2017-12-13
+5NDW,Crystal structure of aminoglycoside TC007 bound to the yeast 80S ribosome,2017-12-13
+5NJT,Structure of the Bacillus subtilis hibernating 100S ribosome reveals the basis for 70S dimerization.,2017-06-14
+5NO2,RsgA-GDPNP bound to the 30S ribosomal subunit (RsgA assembly intermediate),2017-05-24
+5NO3,RsgA-GDPNP bound to the 30S ribosomal subunit (RsgA assembly intermediate without uS3),2017-05-31
+5NO4,RsgA-GDPNP bound to the 30S ribosomal subunit (RsgA assembly intermediate with uS3),2017-05-31
+5NP6,70S structure prior to bypassing,2017-06-14
+5O2R,Cryo-EM structure of the proline-rich antimicrobial peptide Api137 bound to the terminating ribosome,2017-07-26
+5O5J,Structure of the 30S small ribosomal subunit from Mycobacterium smegmatis,2017-07-12
+5OA3,Human 40S-eIF2D-re-initiation complex,2017-08-09
+5OPT,Structure of KSRP in context of Trypanosoma cruzi 40S,2017-11-15
+5TBW,Crystal structure of chlorolissoclimide bound to the yeast 80S ribosome,2017-07-26
+5U4I,Structural Basis of Co-translational Quality Control by ArfA and RF2 Bound to Ribosome,2017-01-11
+5U4J,Structural Basis of Co-translational Quality Control by ArfA and RF2 Bound to Ribosome,2017-01-11
+5U9F,3.2 A cryo-EM ArfA-RF2 ribosome rescue complex (Structure II),2017-03-22
+5U9G,3.2 A cryo-EM ArfA-RF2 ribosome rescue complex (Structure I),2017-03-22
+5UYK,70S ribosome bound with cognate ternary complex not base-paired to A site codon (Structure I),2017-06-07
+5UYL,70S ribosome bound with cognate ternary complex base-paired to A site codon (Structure II),2017-06-14
+5UYM,"70S ribosome bound with cognate ternary complex base-paired to A site codon, closed 30S (Structure III)",2017-06-07
+5UYN,70S ribosome bound with near-cognate ternary complex not base-paired to A site codon (Structure I-nc),2017-06-07
+5UYP,"70S ribosome bound with near-cognate ternary complex base-paired to A site codon, open 30S (Structure II-nc)",2017-06-07
+5UYQ,"70S ribosome bound with near-cognate ternary complex base-paired to A site codon, closed 30S (Structure III-nc)",2017-06-07
+5UZ4,The cryo-EM structure of YjeQ bound to the 30S subunit suggests a fidelity checkpoint function for this protein in ribosome assembly,2017-04-19
+5V8I,Thermus thermophilus 70S ribosome lacking ribosomal protein uS17,2018-03-28
+5V93,Cryo-EM structure of the 70S ribosome from Mycobacterium tuberculosis bound with Capreomycin,2017-09-20
+5VYC,Crystal structure of the human 40S ribosomal subunit in complex with DENR-MCT-1.,2017-07-19
+5WDT,70S ribosome-EF-Tu H84A complex with GppNHp,2018-04-25
+5WE4,70S ribosome-EF-Tu wt complex with GppNHp,2018-04-25
+5WE6,70S ribosome-EF-Tu H84A complex with GTP and cognate tRNA,2018-04-25
+5WF0,70S ribosome-EF-Tu H84A complex with GTP and near-cognate tRNA (Complex C2),2018-05-02
+5WFK,70S ribosome-EF-Tu H84A complex with GTP and near-cognate tRNA (Complex C3),2018-05-02
+5WFS,70S ribosome-EF-Tu H84A complex with GTP and near-cognate tRNA (Complex C4),2018-05-02
+5X8P,Structure of the 70S chloroplast ribosome from spinach,2017-06-14
+5X8R,Structure of the 30S small subunit of chloroplast ribosome from spinach,2017-06-07
+5XYI,Small subunit of Trichomonas vaginalis ribosome,2017-08-30
+5XYU,Small subunit of Mycobacterium smegmatis ribosome,2017-09-27
+5ZLU,Ribosome Structure bound to ABC-F protein.,2018-08-01
+6B4V,Antibiotic blasticidin S and E. coli release factor 1 bound to the 70S ribosome,2018-02-07
+6BOH,Antibiotic blasticidin S and E. coli release factor 1 (containing deletion 302-304) bound to the 70S ribosome,2018-05-23
+6BOK,E. coli release factor 1 (containing deletion 302-304) bound to the 70S ribosome,2018-05-23
+6C4I,Conformation of methylated GGQ in the peptidyl transferase center during translation termination,2018-02-21
+6C5L,Conformation of methylated GGQ in the Peptidyl Transferase Center during translation termination (T. thermophilus),2018-02-21
+6CFK,Crystal structure of the Thermus thermophilus 70S ribosome in complex with D-histidyl-CAM and bound to protein Y (YfiA) at 2.7A resolution,2018-03-07
+6CFL,Crystal structure of the Thermus thermophilus 70S ribosome in complex with lysyl-CAM and bound to protein Y (YfiA) at 2.6A resolution,2018-03-07
+6DNC,E.coli RF1 bound to E.coli 70S ribosome in response to UAU sense A-site codon,2018-07-04
+6ENJ,Polyproline-stalled ribosome in the presence of A+P site tRNA and elongation-factor P (EF-P),2017-11-22
+6ENU,Polyproline-stalled ribosome in the presence of elongation-factor P (EF-P),2017-11-22
+6FKR,Crystal structure of the dolphin proline-rich antimicrobial peptide Tur1A bound to the Thermus thermophilus 70S ribosome,2018-03-28
+6GQ1,"Cryo-EM reconstruction of yeast 80S ribosome in complex with mRNA, tRNA and eEF2 (GMPPCP/sordarin)",2018-07-11
+6GQB,"Cryo-EM reconstruction of yeast 80S ribosome in complex with mRNA, tRNA and eEF2 (GDP+AlF4/sordarin)",2018-07-11
+6GQV,"Cryo-EM recosntruction of yeast 80S ribosome in complex with mRNA, tRNA and eEF2 (GMPPCP)",2018-07-11
+6GXP,Cryo-EM structure of a rotated E. coli 70S ribosome in complex with RF3-GDPCP(RF3-only),2018-08-15
+6GZZ,T. thermophilus hibernating 100S ribosome (amc),2018-10-24
+6H4N,Structure of a hibernating 100S ribosome reveals an inactive conformation of the ribosomal protein S1 - 70S Hibernating E. coli Ribosome,2018-09-05
+6H58,Structure of a hibernating 100S ribosome reveals an inactive conformation of the ribosomal protein S1 - Full 100S Hibernating E. coli Ribosome,2018-09-05
+6HA8,Cryo-EM structure of the ABCF protein VmlR bound to the Bacillus subtilis ribosome,2018-08-29
+6GZQ,T. thermophilus hibernating 70S ribosome,2018-10-24
+6HHQ,Crystal structure of compound C45 bound to the yeast 80S ribosome,2019-02-20
+6HTQ,Stringent response control by a bifunctional RelA enzyme in the presence and absence of the ribosome,2019-10-23
+6I0Y,TnaC-stalled ribosome complex with the titin I27 domain folding close to the ribosomal exit tunnel,2018-12-05
+6IP8,Cryo-EM structure of the HCV IRES dependently initiated CMV-stalled 80S ribosome (Structure iv),2019-05-29
+6NEQ,Structure of human mitochondrial translation initiation factor 3 bound to the small ribosomal subunit-Class-II,2019-02-27
+6NF8,Structure of human mitochondrial translation initiation factor 3 bound to the small ribosomal subunit -Class I,2019-02-27
+6NU2,Structural insights into unique features of the human mitochondrial ribosome recycling,2019-04-17
+6O7K,30S initiation complex,2019-05-29
+6O9K,70S initiation complex,2019-05-29
+6OG7,70S termination complex with RF2 bound to the UGA codon. Non-rotated ribosome with RF2 bound (Structure II),2019-09-25
+6OGG,70S termination complex with RF2 bound to the UGA codon. Rotated ribosome with RF2 bound (Structure IV).,2019-09-25
+6OLE,Human ribosome nascent chain complex (CDH1-RNC) stalled by a drug-like molecule with AP and PE tRNAs,2019-06-19
+6OLF,Human ribosome nascent chain complex (CDH1-RNC) stalled by a drug-like molecule with AA and PE tRNAs,2019-06-19
+6OLG,Human ribosome nascent chain complex stalled by a drug-like small molecule (CDH1_RNC with PP tRNA),2019-06-19
+6OLZ,Human ribosome nascent chain complex (PCSK9-RNC) stalled by a drug-like molecule with PP tRNA,2019-06-19
+6OM0,Human ribosome nascent chain complex (PCSK9-RNC) stalled by a drug-like molecule with AP and PE tRNAs,2019-06-19
+6OM7,Human ribosome nascent chain complex (PCSK9-RNC) stalled by a drug-like small molecule with AA and PE tRNAs,2019-06-19
+6OSK,RF1 accommodated 70S complex at 60 ms,2019-06-26
+6OSQ,RF1 accommodated state bound Release complex 70S at long incubation time point,2019-06-26
+6OST,RF2 pre-accommodated state bound Release complex 70S at 24ms,2019-06-19
+6OT3,RF2 accommodated state bound Release complex 70S at 24 ms,2019-06-19
+6OTR,Dimeric E.coli YoeB bound to Thermus thermophilus 70S post-cleavage (AAU),2019-08-21
+6ORL,RF1 pre-accommodated 70S complex at 24 ms,2019-06-19
+6OGF,70S termination complex with RF2 bound to the UGA codon. Partially rotated ribosome with RF2 bound (Structure III).,2019-09-25
+6NY6,Structure of dimeric Escherichia coli toxin YoeB bound to the Thermus thermophilus 30S ribosome,2019-08-21
+6OUO,RF2 accommodated state bound 70S complex at long incubation time,2019-06-19
+6OXA,Dimeric E.coli YoeB bound to Thermus thermophilus 70S pre-cleavage (AAU),2019-08-21
+6OXI,Dimeric E.coli YoeB bound to Thermus thermophilus 70S post-cleavage (UAA),2019-08-21
+6PPK,RbgA+45SRbgA complex,2019-09-18
+6Q9A,Structure of tmRNA SmpB bound past E site of E. coli 70S ribosome,2019-04-17
+6QKL,Mechanism of eIF6 release from the nascent 60S ribosomal subunit,2019-03-20
+6QT0,Cryo-EM structures of Lsg1-TAP pre-60S ribosomal particles,2019-06-26
+6R86,Yeast Vms1-60S ribosomal subunit complex (post-state),2019-07-31
+6R87,Yeast Vms1 (Q295L)-60S ribosomal subunit complex (pre-state without Arb1),2019-06-26
+6RW4,Structure of human mitochondrial 28S ribosome in complex with mitochondrial IF3,2020-06-03
+6RW5,Structure of human mitochondrial 28S ribosome in complex with mitochondrial IF2 and IF3,2020-06-03
+6S47,Saccharomyces cerevisiae 80S ribosome bound with ABCF protein New1,2019-07-24
+6SJ6,Cryo-EM structure of 50S-RsfS complex from Staphylococcus aureus,2020-04-08
+6SKF,Cryo-EM Structure of T. kodakarensis 70S ribosome,2020-07-29
+6SNT,Yeast 80S ribosome stalled on SDD1 mRNA.,2020-03-04
+6SWA,Mus musculus brain neocortex ribosome 60S bound to Ebp1,2020-09-30
+6SWD,IC2 body model of cryo-EM structure of a full archaeal ribosomal translation initiation complex devoid of aIF1 in P. abyssi,2020-02-19
+6SWE,IC2 head of cryo-EM structure of a full archaeal ribosomal translation initiation complex devoid of aIF1 in P. abyssi,2020-02-19
+6SXO,Cryo-EM structure of the human Ebp1-ribosome complex,2020-02-19
+6SZS,Release factor-dependent ribosome rescue by BrfA in the Gram-positive bacterium Bacillus subtilis,2019-12-04
+6TBV,Cryo-EM structure of an Escherichia coli ribosome-SpeFL complex stalled in response to L-ornithine (Replicate 2),2020-01-01
+6TC3,Cryo-EM structure of an Escherichia coli ribosome-SpeFL complex stalled in response to L-ornithine (Replicate 1),2020-01-01
+6TH6,Cryo-EM Structure of T. kodakarensis 70S ribosome,2020-07-29
+6TMF,Structure of an archaeal ABCE1-bound ribosomal post-splitting complex,2020-02-12
+6TNN,Mini-RNase III (Mini-III) bound to 50S ribosome with precursor 23S rRNA,2020-09-30
+6TNU,Yeast 80S ribosome in complex with eIF5A and decoding A-site and P-site tRNAs.,2020-04-22
+6TPQ,RNase M5 bound to 50S ribosome with precursor 5S rRNA,2020-09-30
+6UCQ,Crystal structure of the Thermus thermophilus 70S ribosome recycling complex,2019-12-25
+6VLZ,Structure of the human mitochondrial ribosome-EF-G1 complex (ClassI),2020-08-05
+6VMI,Structure of the human mitochondrial ribosome-EF-G1 complex (ClassIII),2020-08-05
+6WD2,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-A),2020-07-08
+6WD3,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-B1),2020-07-08
+6WD4,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-B2),2020-07-08
+6WD5,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-C1),2020-07-08
+6WD6,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-C2),2020-07-08
+6WD7,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure II-D),2020-07-08
+6WD8,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure III-A),2020-07-08
+6WD9,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure III-B),2020-07-08
+6WDA,Cryo-EM of elongating ribosome with EF-Tu*GTP elucidates tRNA proofreading (Cognate Structure III-C),2020-07-08
+6WDR,Subunit joining exposes nascent pre-40S rRNA for processing and quality control,2020-09-30
+6XA1,Structure of a drug-like compound stalled human translation termination complex,2020-10-07
+6XHX,Crystal structure of the A2058-unmethylated Thermus thermophilus 70S ribosome in complex with erythromycin and protein Y (YfiA) at 2.55A resolution,2020-12-23
+6XU6,Drosophila melanogaster Testis 80S ribosome,2021-07-28
+6Y69,Cryo-EM structure of an Escherichia coli 70S ribosome in complex with antibiotic TetracenomycinX,2020-07-01
+6YBS,Structure of a human 48S translational initiation complex - head,2020-09-16
+6YW5,The structure of the small subunit of the mitoribosome from Neurospora crassa,2020-11-11
+6YWV,The structure of the Atp25 bound assembly intermediate of the mitoribosome from Neurospora crassa,2020-11-11
+6YWX,The structure of the mitoribosome from Neurospora crassa with tRNA bound to the E-site,2020-11-11
+6Z6J,Cryo-EM structure of yeast Lso2 bound to 80S ribosomes under native condition,2020-07-29
+6XE0,Cryo-EM structure of NusG-CTD bound to 70S ribosome (30S: NusG-CTD fragment),2020-07-29
+6Z6K,Cryo-EM structure of yeast reconstituted Lso2 bound to 80S ribosomes,2020-07-29
+6Z6L,Cryo-EM structure of human CCDC124 bound to 80S ribosomes,2020-07-29
+6ZM5,"Human mitochondrial ribosome in complex with OXA1L, mRNA, A/A tRNA, P/P tRNA and nascent polypeptide",2021-01-13
+6ZN5,SARS-CoV-2 Nsp1 bound to a pre-40S-like ribosome complex - state 2,2020-07-29
+6ZS9,Human mitochondrial ribosome in complex with ribosome recycling factor,2020-10-14
+6ZUO,"Human RIO1(kd)-StHA late pre-40S particle, structural state A (pre 18S rRNA cleavage)",2021-05-12
+6ZV6,"Human RIO1(kd)-StHA late pre-40S particle, structural state B (post 18S rRNA cleavage)",2021-05-12
+6ZVH,EDF1-ribosome complex,2020-08-19
+6ZXH,Cryo-EM structure of a late human pre-40S ribosomal subunit - State H2,2020-12-16
+7A1G,Structure of a crosslinked yeast ABCE1-bound 43S pre-initiation complex,2020-10-14
+7AC7,Structure of accomodated trans-translation complex on E. Coli stalled ribosome.,2021-08-18
+7ACJ,Structure of translocated trans-translation complex on E. coli stalled ribosome.,2021-08-18
+7ACR,Structure of post-translocated trans-translation complex on E. coli stalled ribosome.,2021-08-18
+7AFI,Bacterial 30S ribosomal subunit assembly complex state C (body domain),2021-07-07
+7AFL,Bacterial 30S ribosomal subunit assembly complex state D (multibody refinement for body domain of 30S ribosome),2021-07-07
+7AFO,Bacterial 30S ribosomal subunit assembly complex state B (body domain),2021-07-07
+7AQD,Structure of the bacterial RQC complex (Translocating State),2020-11-25
+7AS8,"Bacillus subtilis ribosome quality control complex state B. Ribosomal 50S subunit with P-tRNA, RqcH, and RqcP/YabO",2020-12-09
+7AS9,Bacillus subtilis ribosome-associated quality control complex state A. Ribosomal 50S subunit with peptidyl tRNA in the A/P position and RqcH.,2020-12-23
+7B7D,Yeast 80S ribosome bound to eEF3 and A/A- and P/P-tRNAs,2021-03-10
+7BHP,Cryo-EM structure of the human Ebp1 - 80S ribosome,2021-02-03
+7BL2,pre-50S-ObgE particle state 1,2021-05-12
+7BL3,pre-50S-ObgE particle state 2,2021-05-12
+7BL4,in vitro reconstituted 50S-ObgE-GMPPNP-RsfS particle,2021-05-12
+6ZVI,Mbf1-ribosome complex,2020-09-09
+7BL6,50S-ObgE-GMPPNP particle,2021-05-12
+7BOG,Bacterial 30S ribosomal subunit assembly complex state E (body domain),2021-07-07
+7BOH,Complete Bacterial 30S ribosomal subunit assembly complex state E (+RbfA)(Consensus Refinement),2021-12-08
+7BOI,Bacterial 30S ribosomal subunit assembly complex state F (multibody refinement for body domain of 30S ribosome),2021-07-07
+7D6Z,Molecular model of the cryo-EM structure of 70S ribosome in complex with peptide deformylase and trigger factor,2021-04-07
+7D80,"Molecular model of the cryo-EM structure of 70S ribosome in complex with peptide deformylase, trigger factor, and methionine aminopeptidase",2021-04-07
+7JSS,ArfB Rescue of a 70S Ribosome stalled on truncated mRNA with a partial A-site codon (+2-II),2020-11-11
+7JSW,ArfB Rescue of a 70S Ribosome stalled on truncated mRNA with a partial A-site codon (+2-III),2020-11-11
+7JSZ,ArfB Rescue of a 70S Ribosome stalled on truncated mRNA with a partial A-site codon (+2-IV),2020-11-11
+7JT1,70S ribosome stalled on long mRNA with ArfB-1 and ArfB-2 bound (+9-III),2020-11-11
+7JT2,70S ribosome stalled on long mRNA with ArfB bound in the A site,2020-11-11
+7JT3,Rotated 70S ribosome stalled on long mRNA with ArfB-1 and ArfB-2 bound in the A site (+9-IV),2020-11-11
+7L08,Cryo-EM structure of the human 55S mitoribosome-RRFmt complex.,2021-05-12
+7LS1,80S ribosome from mouse bound to eEF2 (Class II),2021-11-03
+7LS2,80S ribosome from mouse bound to eEF2 (Class I),2021-11-03
+7MD7,Crystal structure of the Thermus thermophilus 70S ribosome in complex with triphenylphosphonium analog of chloramphenicol CAM-C4-TPP and protein Y (YfiA) at 2.80A resolution,2021-04-21
+7MPI,Stm1 bound vacant 80S structure isolated from cbf5-D95A,2022-05-11
+7MPJ,Stm1 bound vacant 80S structure isolated from wild-type,2022-05-11
+7N8B,Cycloheximide bound vacant 80S structure isolated from cbf5-D95A,2022-05-11
+7NAR,Complete Bacterial 30S ribosomal subunit assembly complex state F (+RsgA)(Consensus Refinement),2021-12-08
+7NAS,Bacterial 30S ribosomal subunit assembly complex state A (multibody refinement for body domain of 30S ribosome),2021-07-07
+7NAT,Bacterial 30S ribosomal subunit assembly complex state A (Consensus refinement),2021-12-08
+7NAU,Bacterial 30S ribosomal subunit assembly complex state C (Consensus Refinement),2021-12-08
+7NAV,Bacterial 30S ribosomal subunit assembly complex state D (Consensus refinement),2021-12-08
+7NAW,Bacterial 30S ribosomal subunit assembly complex state B (Consensus Refinement),2025-11-12
+7NHL,"VgaA-LC, an antibiotic resistance ABCF, in complex with 70S ribosome from Staphylococcus aureus",2021-05-05
+7NHN,"VgaL, an antibiotic resistance ABCF, in complex with 70S ribosome from Listeria monocytogenes",2021-05-05
+7NRD,"Structure of the yeast Gcn1 bound to a colliding stalled 80S ribosome with MBF1, A/P-tRNA and P/E-tRNA",2021-04-14
+7O1A,Cryo-EM structure of an Escherichia coli TnaC(R23F)-ribosome complex stalled in response to L-tryptophan,2021-09-01
+7O1C,Cryo-EM structure of an Escherichia coli TnaC(R23F)-ribosome-RF2 complex stalled in response to L-tryptophan,2021-09-01
+7O5B,Cryo-EM structure of a Bacillus subtilis MifM-stalled ribosome-nascent chain complex with (p)ppGpp-SRP bound,2022-02-02
+7O5H,Ribosomal methyltransferase KsgA bound to small ribosomal subunit,2021-06-16
+7OF4,Structure of mature human mitochondrial ribosome large subunit in complex with GTPBP6 (PTC conformation 1).,2021-06-09
+7OF6,Structure of mature human mitochondrial ribosome large subunit in complex with GTPBP6 (PTC conformation 2).,2021-06-09
+7OIZ,Cryo-EM structure of 70S ribosome stalled with TnaC peptide,2021-09-15
+7OPE,RqcH DR variant bound to 50S-peptidyl-tRNA-RqcP RQC complex (rigid body refinement),2021-07-21
+7P2E,"Human mitochondrial ribosome small subunit in complex with IF3, GMPPMP and streptomycin",2022-07-27
+7PAJ,"70S ribosome with EF-Tu-tRNA, P- and E-site tRNAs in Mycoplasma pneumoniae cells",2022-05-25
+7PAK,70S ribosome with EF-Tu-tRNA and P-site tRNA in Mycoplasma pneumoniae cells,2022-05-25
+7PAO,"70S ribosome with EF-G, A*- and P/E-site tRNAs in Mycoplasma pneumoniae cells",2022-05-25
+7PAQ,"70S ribosome with EF-G, A/P- and P/E-site tRNAs in Mycoplasma pneumoniae cells",2022-05-25
+7PAU,free 50S in complex with ribosome recycling factor in untreated Mycoplasma pneumoniae cells,2022-05-25
+7PHA,70S ribosome with EF-Tu-tRNA and P-site tRNA in chloramphenicol-treated Mycoplasma pneumoniae cells,2022-05-25
+7PI9,70S ribosome with EF-Tu-tRNA and P-site tRNA in spectinomycin-treated Mycoplasma pneumoniae cells,2022-05-25
+7PIB,"70S ribosome with EF-G, A/P- and P/E-site tRNAs in spectinomycin-treated Mycoplasma pneumoniae cells",2022-05-25
+7PIP,70S ribosome with EF-Tu-tRNA and P-site tRNA in pseudouridimycin-treated Mycoplasma pneumoniae cells,2022-05-25
+7PIS,"70S ribosome with EF-G, A*- and P/E-site tRNAs in pseudouridimycin-treated Mycoplasma pneumoniae cells",2022-05-25
+7PIT,"70S ribosome with EF-G, A/P- and P/E-site tRNAs in pseudouridimycin-treated Mycoplasma pneumoniae cells",2022-05-25
+7PAR,"70S ribosome with EF-G, ap/P- and pe/E-site tRNAs in Mycoplasma pneumoniae cells",2022-05-25
+7O19,Cryo-EM structure of an Escherichia coli TnaC-ribosome complex stalled in response to L-tryptophan,2021-09-01
+7PJY,Structure of the 70S-EF-G-GDP ribosome complex with tRNAs in chimeric state 1 (CHI1-EF-G-GDP),2021-10-20
+7PNT,Assembly intermediate of mouse mitochondrial ribosome small subunit without mS37 in complex with RbfA and Tfb1m,2022-06-15
+7PNU,Assembly intermediate of mouse mitochondrial ribosome small subunit without mS37 in complex with RbfA inward conformation,2022-06-15
+7PNV,Assembly intermediate of mouse mitochondrial ribosome small subunit without mS37 in complex with RbfA and Mettl15,2022-06-15
+7PNX,Assembly intermediate of human mitochondrial ribosome small subunit without mS37 in complex with RBFA and METTL15 conformation a,2022-06-15
+7PNY,Assembly intermediate of human mitochondrial ribosome small subunit without mS37 in complex with RBFA and METTL15 conformation b,2022-06-15
+7PNZ,Assembly intermediate of human mitochondrial ribosome small subunit without mS37 in complex with RBFA and METTL15 conformation c,2022-06-15
+7PO0,Assembly intermediate of human mitochondrial ribosome small subunit without mS37 in complex with RBFA and IF3,2022-06-15
+7PO2,"Initiation complex of human mitochondrial ribosome small subunit with IF2, fMet-tRNAMet and mRNA",2022-06-15
+7PZY,Structure of the vacant Candida albicans 80S ribosome,2022-05-18
+7Q08,Structure of Candida albicans 80S ribosome in complex with cycloheximide,2022-05-25
+7Q0F,Structure of Candida albicans 80S ribosome in complex with phyllanthoside,2022-05-18
+7Q0P,Structure of the Candida albicans 80S ribosome in complex with anisomycin,2022-05-18
+7QGR,Structure of the SmrB-bound E. coli disome - collided 70S ribosome,2022-06-22
+7QIY,Specific features and methylation sites of a plant ribosome. 40S head ribosomal subunit.,2022-06-15
+7QV3,Bacillus subtilis MutS2-collided disome complex (MutS2 conf.2; Leading 70S),2022-03-09
+7RQA,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site aminoacyl-tRNA analog ACC-PMN, and P-site MTI-tripeptidyl-tRNA analog ACCA-ITM at 2.40A resolution",2022-01-26
+7RQB,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site aminoacyl-tRNA analog ACC-PMN, and P-site MAI-tripeptidyl-tRNA analog ACCA-IAM at 2.45A resolution",2022-01-26
+7RQC,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site aminoacyl-tRNA analog ACC-PMN, and P-site MFI-tripeptidyl-tRNA analog ACCA-IFM at 2.50A resolution",2022-01-26
+7RQD,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site deacylated tRNA analog CACCA, P-site MTI-tripeptidyl-tRNA analog ACCA-ITM, and chloramphenicol at 2.50A resolution",2022-01-26
+7RQE,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site deacylated tRNA analog CACCA, P-site MAI-tripeptidyl-tRNA analog ACCA-IAM, and chloramphenicol at 2.40A resolution",2022-01-26
+7S0S,M. tuberculosis ribosomal RNA methyltransferase TlyA bound to M. smegmatis 50S ribosomal subunit,2022-03-30
+7SA4,Damaged 70S ribosome with PrfH bound,2022-08-03
+7QGU,Structure of the B. subtilis disome - stalled 70S ribosome,2022-03-16
+7Q0R,Structure of the Candida albicans 80S ribosome in complex with blasticidin s,2022-05-25
+7SYQ,"Structure of the wt IRES and 40S ribosome ternary complex, open conformation. Structure 11(wt)",2022-07-27
+7SYS,"Structure of the delta dII IRES eIF2-containing 48S initiation complex, closed conformation. Structure 12(delta dII).",2022-07-27
+7SYW,"Structure of the wt IRES eIF5B-containing 48S initiation complex, closed conformation. Structure 15(wt)",2022-07-13
+7TQL,CryoEM structure of the human 40S small ribosomal subunit in complex with translation initiation factors eIF1A and eIF5B.,2022-04-27
+7UG7,70S ribosome complex in an intermediate state of translocation bound to EF-G(GDP) stalled by Argyrin B,2022-05-18
+7UNV,Pseudomonas aeruginosa 70S ribosome initiation complex bound to IF2-GDPCP (structure II-A),2022-06-22
+7UNW,Pseudomonas aeruginosa 70S ribosome initiation complex bound to IF2-GDPCP (structure II-B),2022-06-22
+7V2M,"T.thermophilus 30S ribosome with KsgA, class K1k4",2022-04-06
+7V2O,"T.thermophilus 30S ribosome with KsgA, class K4",2022-04-06
+7V2P,"T.thermophilus 30S ribosome with KsgA, class K5",2022-04-06
+7V2Q,"T.thermophilus 30S ribosome with KsgA, class K6",2022-04-06
+7WTM,Cryo-EM structure of a yeast pre-40S ribosomal subunit - State Dis-E,2022-10-19
+7WTN,Cryo-EM structure of a yeast pre-40S ribosomal subunit - State Tsr1-1 (with Rps2),2022-10-19
+7WTO,Cryo-EM structure of a yeast pre-40S ribosomal subunit - State Tsr1-1 (without Rps2),2022-10-19
+7ZAI,"Cryo-EM structure of a Pyrococcus abyssi 30S bound to Met-initiator tRNA, mRNA and aIF1A.",2022-07-13
+7ZHG,High-resolution cryo-EM structure of Pyrococcus abyssi 30S ribosomal subunit bound to mRNA and initiator tRNA anticodon stem-loop,2022-06-29
+7ZJW,Rabbit 80S ribosome as it decodes the Sec-UGA codon,2022-10-19
+7ZJX,Rabbit 80S ribosome programmed with SECIS and SBP2,2022-09-07
+7ZS5,Structure of 60S ribosomal subunit from S. cerevisiae with eIF6 and tRNA,2023-02-22
+8A3D,Human mature large subunit of the ribosome with eIF6 and homoharringtonine bound,2023-03-08
+8A57,Cryo-EM structure of HflXr bound to the Listeria monocytogenes 50S ribosomal subunit.,2022-11-02
+7V2N,"T.thermophilus 30S ribosome with KsgA, class K2",2022-04-06
+7V2L,"T.thermophilus 30S ribosome with KsgA, class K1k2",2022-04-06
+7SYV,"Structure of the wt IRES eIF5B-containing pre-48S initiation complex, open conformation. Structure 14(wt)",2022-07-20
+7SYR,"Structure of the wt IRES eIF2-containing 48S initiation complex, closed conformation. Structure 12(wt).",2022-07-27
+8AKN,Cryo-EM structure of the proline-rich antimicrobial peptide drosocin bound to the terminating ribosome,2023-03-08
+8AM9,Cryo-EM structure of the proline-rich antimicrobial peptide drosocin bound to the elongating ribosome,2023-03-08
+8ANA,Cryo-EM structure of the proline-rich antimicrobial peptide drosocin bound to the 50S ribosomal subunit,2023-03-08
+8ANY,"Human mitochondrial ribosome in complex with LRPPRC, SLIRP, A-site, P-site, E-site tRNAs and mRNA",2023-08-16
+8AP4,Structure of Escherischia coli heat shock protein Hsp15 in complex with ribosomal 50S subunits bearing peptidyl-tRNA,2022-11-16
+8B6C,Cryo-EM structure of ribosome-Sec61 in complex with cyclotriazadisulfonamide derivative CK147,2023-02-22
+8BH7,The complex of immature 30S ribosomal subunit with Ribosome maturation factor P (RimP) from Staphylococcus aureus,2023-09-20
+8BJQ,Structure of a yeast 80S ribosome-bound N-Acetyltransferase B complex,2023-02-08
+8BN3,"Yeast 80S, ES7s delta, eIF5A, Stm1 containing",2024-01-10
+8BQD,Yeast 80S ribosome in complex with Map1 (conformation 1),2023-03-22
+8BQX,Yeast 80S ribosome in complex with Map1 (conformation 2),2023-03-22
+8BYV,Cryo-EM structure of a Staphylococus aureus 30S-RbfA complex,2023-12-27
+8C83,Cryo-EM structure of in vitro reconstituted Otu2-bound Ub-40S complex,2023-05-24
+8CD1,70S-PHIKZ014,2024-01-24
+8CDR,Translocation intermediate 2 (TI-2) of 80S S. cerevisiae ribosome with ligands and eEF2 in the presence of sordarin,2023-09-20
+8CDU,Rnase R bound to a 30S degradation intermediate (main state),2023-12-20
+8CDV,Rnase R bound to a 30S degradation intermediate (state II),2023-12-20
+8CEC,Rnase R bound to a 30S degradation intermediate (State I - head-turning),2023-12-20
+8CED,Rnase R bound to a 30S degradation intermediate (State I - head-turning),2023-12-20
+8CEE,Rnase R bound to a 30S degradation intermediate (State I - head-turning),2023-12-20
+8CQ7,Crystal structure of phyllanthoside bound to the Candida albicans 80S ribosome,2024-09-11
+8CQW,Crystal structure of the Candida albicans 80S ribosome in complex with Hygromycin B,2024-09-18
+8CRE,Crystal structure of the Candida albicans 80S ribosome in complex with geneticin G418,2024-09-18
+8CST,Human mitochondrial small subunit assembly intermediate (State E),2022-12-14
+8D8J,Yeast mitochondrial small subunit assembly intermediate (State 1),2022-12-21
+8EYT,30S_delta_ksgA+KsgA complex,2023-09-06
+8FC1,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and erythromycin at 2.50A resolution",2023-07-12
+8FC2,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and azithromycin at 2.50A resolution",2023-07-12
+8FC3,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and telithromycin at 2.60A resolution",2023-07-12
+8FC4,"Crystal structure of the A2058-N6-dimethylated Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and erythromycin at 2.45A resolution",2023-07-26
+8FC5,"Crystal structure of the A2058-N6-dimethylated Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and azithromycin at 2.65A resolution",2023-07-26
+8FC6,"Crystal structure of the A2058-N6-dimethylated Thermus thermophilus 70S ribosome in complex with protein Y, hygromycin A, and telithromycin at 2.35A resolution",2023-07-26
+8FN2,The structure of a 50S ribosomal subunit in the Lyme disease pathogen Borreliella burgdorferi,2023-11-08
+8FZD,"Cryo-EM structure of an E. coli non-rotated ribosome termination complex bound with apoRF3, RF1, P- and E-site tRNAPhe (Composite state I-B)",2024-07-17
+8FZE,"Cryo-EM structure of an E. coli non-rotated ribosome termination complex bound with RF1, P- and E-site tRNAPhe (State I-A)",2024-07-17
+8FZF,Cryo-EM structure of an E. coli rotated ribosome complex bound with RF3-ppGpp and p/E-tRNAPhe (Composite state I-C),2024-06-26
+8FZG,"Cryo-EM structure of an E. coli non-rotated ribosome termination complex bound with RF3-GDPCP, RF1, P- and E-site tRNAPhe (Composite state II-A)",2024-07-17
+8FZH,"Cryo-EM structure of an E. coli non-rotated ribosome termination complex bound with RF1, P- and E-site tRNAPhe (State II-D)",2024-07-17
+8FZJ,Cryo-EM structure of an E. coli rotated ribosome bound with RF3-GDPCP and p/E-tRNAPhe (Composite state II-C),2024-07-17
+8G2U,Time-resolved cryo-EM study of the 70S recycling by the HflX:control-apo-70S at 900ms,2023-12-06
+8G31,Time-resolved cryo-EM study of the 70S recycling by the HflX:2nd Intermediate,2023-12-06
+8G34,Time-resolved cryo-EM study of the 70S recycling by the HflX:1st intermediate,2023-12-06
+8G38,Time-resolved cryo-EM study of the 70S recycling by the HflX:3rd Intermediate,2023-12-06
+8G7P,Structure of the Escherichia coli 70S ribosome in complex with EF-Tu and Ile-tRNAIle(LAU) bound to the cognate AUA codon (Structure I),2024-03-06
+8G7Q,Structure of the Escherichia coli 70S ribosome in complex with EF-Tu and Ile-tRNAIle(LAU) bound to the near-cognate AUG codon (Structure II),2024-03-06
+8GHU,Methyltransferase RmtC bound to the 30S ribosomal subunit,2023-04-12
+8IP8,Wheat 80S ribosome stalled on AUG-Stop boron dependently,2024-02-21
+8IPA,Wheat 80S ribosome stalled on AUG-Stop boron dependently with cycloheximide,2024-02-21
+8FZI,Cryo-EM structure of an E. coli rotated ribosome bound with RF3-GDPCP and p/E-tRNAPhe (Composite state II-B),2024-07-17
+8D8L,Yeast mitochondrial small subunit assembly intermediate (State 3),2022-12-14
+8JSG,Structure of the 30S-IF3 complex from Escherichia coli,2024-02-21
+8JSH,Structure of the 30S-body-IF3 complex from Escherichia coli,2024-01-24
+8K82,"Cryo-EM structure of the yeast 80S ribosome with tigecycline, Not5 and P-site tRNA",2024-07-10
+8KAB,Mycobacterium smegmatis 50S ribosomal subunit-HflX complex,2024-07-31
+8OEQ,Crystal structure of the Candida albicans 80S ribosome in complex with Paromomycin (250uM),2024-09-25
+8OH6,Crystal structure of the Candida albicans 80S ribosome in complex with Paromomycin (500umol),2024-10-02
+8OI5,Crystal structure of the Candida albicans 80S ribosome in complex with Paromomycin (2mM),2024-10-09
+8OIQ,39S mammalian mitochondrial large ribosomal subunit with mtRF1 and P-site tRNA,2023-06-14
+8OIR,55S human mitochondrial ribosome with mtRF1 and P-site tRNA,2023-06-14
+8OIS,28S human mitochondrial small ribosomal subunit with mtRF1 and P-site tRNA,2023-06-14
+8OIT,39S human mitochondrial large ribosomal subunit with mtRF1 and P-site tRNA,2023-06-14
+8OJ3,Crystal structure of the Candida albicans 80S ribosome in complex with geneticin G418 (rotated state),2024-10-09
+8OM2,Small subunit of yeast mitochondrial ribosome in complex with METTL17/Rsm22.,2024-01-10
+8OM3,Small subunit of yeast mitochondrial ribosome in complex with IF3/Aim23.,2024-01-10
+8ONY,Human Methionine Aminopeptidase 2 at the 80S ribosome,2024-02-21
+8ONZ,Chaetomium thermophilum Methionine Aminopeptidase 2 at the 80S ribosome,2024-02-21
+8P16,E167K RF2 on E. coli 70S release complex with UGG (Structure I),2024-05-22
+8P17,E167K RF2 on E. coli 70S release complex with UGG (Structure II),2024-05-22
+8P18,E167K RF2 on E. coli 70S release complex with UGG (Structure III),2024-05-22
+8P2F,Staphylococcus aureus 70S ribosome with elongation factor G locked with fusidic acid cyclopentane in post-translocational state,2024-05-01
+8P2G,Staphylococcus aureus 70S ribosome with elongation factor G locked with fusidic acid cyclopentane with a tRNA in pe/E chimeric state,2024-05-01
+8P2H,Staphylococcus aureus 70S ribosome with elongation factor G locked with fusidic acid with a tRNA in pe/E chimeric state,2024-05-01
+8P4V,80S yeast ribosome in complex with HaterumaimideQ,2024-10-16
+8P7X,Mycoplasma pneumoniae 70S ribosome in chloramphenicol-treated cells,2024-11-20
+8P7Y,Mycoplasma pneumoniae 70S ribosome with second S4 protein on large subunit,2024-11-20
+8P85,80S yeast ribosome in complex with Fluorolissoclimide,2025-06-25
+8P8B,Mycoplasma pneumoniae large ribosomal subunit in chloramphenicol-treated cells,2024-11-20
+8P8V,Mycoplasma pneumoniae di-ribosome in chloramphenicol-treated cells (leading 70S),2024-11-20
+8P8W,Mycoplasma pneumoniae di-ribosome in chloramphenicol-treated cells (following 70S),2024-11-20
+8P9A,80S yeast ribosome in complex with Methyllissoclimide,2024-11-27
+8PHJ,cA4-bound Cami1 in complex with 70S ribosome,2023-12-13
+8PNN,80S yeast ribosome in complex with Bromolissoclimide,2025-05-28
+8QFD,UFL1 E3 ligase bound 60S ribosome,2024-02-21
+8QHU,CRYO-EM STRUCTURE OF LEISHMANIA MAJOR 80S RIBOSOME : LM32Cs1C1 snoRNA overexpression,2025-02-12
+8QK7,E167K RF2 on E. coli 70S release complex with UAA,2024-09-25
+8QOA,Structure of SecM-stalled Escherichia coli 70S ribosome,2024-03-20
+8QPP,Bacillus subtilis MutS2-collided disome complex (stalled 70S),2023-12-27
+8QRL,"mt-SSU assembly intermediate in GTPBP8 knock-out cells, state 2",2024-06-26
+8QRM,"mt-SSU assembly intermediate in GTPBP8 knock-out cells, state 3",2024-06-26
+8QRN,"mt-SSU in GTPBP8 knock-out cells, state 4",2024-06-26
+8R55,Bacillus subtilis MutS2-collided disome complex (collided 70S),2024-01-17
+8RDV,"Cryo-EM structure of P. urativorans 70S ribosome in complex with hibernation factor Balon, mRNA and P-site tRNA (structure 2).",2024-02-21
+8RDW,Cryo-EM structure of P. urativorans 70S ribosome in complex with hibernation factor Balon and EF-Tu(GDP) (structure 3).,2024-02-21
+8RPY,Escherichia coli 50S subunit in complex with the antimicrobial peptide Api137,2024-05-22
+8RPZ,Escherichia coli 50S subunit in complex with the antimicrobial peptide Api88 - conformation I,2024-05-22
+8RQ0,Escherichia coli 50S subunit in complex with the antimicrobial peptide Api88 - conformation II,2024-05-22
+8RQ2,Escherichia coli 50S subunit in complex with the antimicrobial peptide Api88 - conformation III,2024-05-22
+8S1U,YlmH bound to stalled 50S subunits with RqcH and PtRNA,2024-06-12
+8T3A,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, sordarin, and hibernating factor Los2",2024-12-11
+8T3B,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, and sordarin, Structure I",2024-12-11
+8T3C,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, and sordarin, Structure II",2024-12-11
+8T3D,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, and sordarin, Structure III",2024-12-11
+8T3E,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, and sordarin, Structure IV",2024-12-11
+8T3F,"Hypomethylated yeast 80S bound with Taura syndrome virus (TSV) internal ribosome entry site (IRES), eEF2, GDP, and sordarin, Structure V",2024-12-11
+8T5D,Cryo-EM studies of the interplay between uS2 ribosomal protein and leaderless mRNA during bacterial translation initiation,2024-08-28
+8T8B,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site aminoacyl-tRNA analog ACC-PMN, and P-site formyl-MAI-tripeptidyl-tRNA analog ACCA-IAMf at 2.65A resolution",2023-07-19
+8T8C,"Crystal structure of the Thermus thermophilus 70S ribosome in complex with protein Y, A-site aminoacyl-tRNA analog ACC-PMN, and P-site formyl-MFI-tripeptidyl-tRNA analog ACCA-IFMf at 2.60A resolution",2023-07-19
+8TPU,Subtomogram averaged consensus structure of the malarial 80S ribosome in Plasmodium falciparum-infected human erythrocytes,2024-08-14
+8UTI,Eukaryotic 80S ribosome with Reh1 and A/P site tRNA,2024-11-06
+8UU9,Cryo-EM structure of the ratcheted Listeria innocua 70S ribosome (head-swiveled) in complex with HflXr and pe/E-tRNA (structure II-D),2024-02-28
+8UUA,Cryo-EM structure of the Listeria innocua 50S ribosomal subunit in complex with HflXr (structure III),2024-02-28
+8VFT,Translating 80S rabbit ribosome stalled by emetine with eEF2,2024-12-25
+8VK0,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX:50S-HflX-A,2025-02-19
+8VK7,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX:50S-HflX-B,2025-02-19
+8VKI,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX:50S-HflX-C,2025-02-19
+8VPK,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX and erythromycin:50S-HflX-B-Ery,2025-04-30
+8VR4,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX and erythromycin:50S-HflX-A-Ery,2025-02-19
+8VR8,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX and chloramphenicol:50S-HflX-B-Clm,2025-02-19
+8VRL,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to HflX and chloramphenicol:50S-HflX-A-Clm,2025-02-19
+8VS9,Endogenous trans-translation complex with tmRNA*SmpB in the P site and alanyl-tRNA in the A site and deacyl-tRNA in the E site of E. coli 70S ribosome,2024-05-01
+8VSA,Endogenous trans-translation complex with tmRNA*SmpB in the P site and alanyl-tRNA in the A site of E. coli 70S ribosome,2024-05-01
+8VTW,Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with macrolone MCX-128 and protein Y at 2.35A resolution,2024-08-07
+8VKW,Structure of Mycobacterium smegmatis 50S ribosomal subunit bound to delNTE-HflX,2025-02-19
+8T5H,Cryo-EM studies of the interplay between uS2 ribosomal protein and leaderless mRNA during bacterial translation initiation,2024-08-28
+8VTY,Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with ciprofloxacin and protein Y at 2.60A resolution,2024-08-07
+8W51,Structure of YchF(H114A) on E.coli 50S ribosomal subunit,2024-08-28
+8WI7,"Cryo- EM structure of Mycobacterium smegmatis 70S ribosome, bS1 and RafH.",2024-02-28
+8WIB,"Cryo- EM structure of Mycobacterium smegmatis 70S ribosome, E- tRNA and RafH.",2024-02-28
+8WID,"Cryo- EM structure of Mycobacterium smegmatis 30S ribosomal subunit (body 2) of 70S ribosome, E- tRNA and RafH.",2024-02-28
+8WIF,Cryo- EM structure of Mycobacterium smegmatis 30S ribosomal subunit (body 2) of 70S ribosome and RafH.,2024-02-28
+8WRC,Time-Resolved Ambient Temperature Kineto-Crystallographic Structure of Initiation Factor in Complex with Ribosome,2025-04-16
+8XP2,Cryo-EM structure of the human 40S ribosome with LARP1,2024-11-20
+8XP3,Cryo-EM structure of the human 40S ribosome with LARP1 and LRRC47,2024-11-20
+8XSZ,"Cryo-EM structure of the human 80S ribosome with Tigecycline, E-tRNA and P-tRNA",2024-07-10
+8XXL,Cryo-EM structure of the human 40S ribosome with PDCD4,2024-05-01
+8XXM,Cryo-EM structure of the human 40S ribosome with PDCD4 and eIF3G,2024-05-01
+8Y0U,dormant ribosome with STM1,2024-02-07
+8Y0X,Dormant ribosome with SERBP1,2024-02-07
+8YLD,State 4a (S4a) of yeast 80S ribosome bound to 2 tRNAs and open eEF3 and eEF2 during translocation,2024-12-11
+8YLR,State 6 (S6) of yeast 80S ribosome bound to 2 tRNAs and eEF2 and eEF3 during tranlocation,2024-12-11
+8YP6,Cryo-EM map of 30S ribosomal subunit in complex with MetAP1c of Mycobacterium smegmatis,2025-03-19
+8Z70,State 1 (S1) of yeast 80S ribosome bound to 2 tRNAs during mRNA decoding,2024-12-11
+8ZDB,Cryo-EM structure of the human ubiquitylated 40S ribosome with RIOK3,2025-02-12
+8ZFI,Structure of E.coli ribosome in complex with an engineered arrest peptide and trigger factor,2025-06-18
+8ZTV,70S ribosome arrested by PepNL with RF2,2025-03-19
+8Z71,State 1a (S1a) of yeast 80S ribosome bound to open eEF3 and 2 tRNAs and eEF1A during mRNA decoding,2024-12-11
+8XU8,State 2c(S2c) of yeast 80S ribosome bound to compact eEF2 and 2 tRNAs during peptidyl transferation,2024-12-11
+8WI9,"Cryo- EM structure of Mycobacterium smegmatis 30S ribosomal subunit (body 2) of 70S ribosome, bS1 and RafH.",2024-02-28
+8WHX,Cryo- EM structure of Mycobacterium smegmatis 70S ribosome and RafH.,2024-02-28
+9B0Q,In situ human top-back di-ribosome structure (Composite map),2025-03-19
+9BDL,80S ribosome with angiogenin,2024-07-24
+9BDN,80S ribosome with angiogenin and tRNAAla,2024-07-24
+9BKD,The structure of human Pdcd4 bound to the 40S small ribosomal subunit,2024-09-04
+9BS0,YphC-treated 45SYphC particle. Class 5,2024-12-25
+9BSL,45SRbgA particle in complex with RbgA and YphC. Class A,2024-12-25
+9BSS,45SRbgA particle in complex with RbgA and YphC. Class B,2024-12-25
+9C3H,Structure of the CNOT3-bound human 80S ribosome with tRNA-ARG in the P-site.,2024-12-04
+9CL9,"WT 12C IM fraction, B-b3 with RluB bound",2024-07-24
+9D7R,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with Fva1 antimicrobial peptide, mRNA, A-site release factor 1, and deacylated P-site and E-site tRNAphe at 2.70A resolution",2024-11-13
+9D7S,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with Api antimicrobial peptide, mRNA, A-site release factor 1, and deacylated P-site and E-site tRNAphe at 2.85A resolution",2024-11-13
+9D7T,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with Api137 antimicrobial peptide, mRNA, A-site release factor 1, and deacylated P-site and E-site tRNAphe at 2.70A resolution",2024-11-13
+9DFE,Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with lasso peptide lariocidin and protein Y at 2.60A resolution,2024-11-20
+9E0N,M. smegmatis unmethylated 70S ribosome structure,2025-07-16
+9F58,Gcn2 dimer bound to the 60S ribosomal subunit,2025-03-26
+9F9S,Yeast SDD1 Disome with Mbf1,2024-12-04
+9FCO,Structure of E. coli 30S-IF1-IF3-mRNA-Kasugamycin complex,2025-03-19
+9FDA,Structure of E. coli 30S-IF1-IF3-mRNA-Edeine complex,2025-03-19
+9FIB,Structure of 30S-IF1-IF3-mRNA-GE81112A complex,2025-03-19
+9FNY,PF30S-PF30S dimer mediated by aRDF from P. furiosus (Structure I),2025-01-15
+9FNZ,PF30S-PF30S dimer mediated by aRDF from P. furiosus (Structure II),2025-01-15
+9FO0,PF30S ribosomal subunit - control,2025-01-15
+9ED0,Human LARP1 bound to the 40S small ribosomal subunit,2025-07-30
+9E0P,M. smegmatis methylated 70S ribosome structure,2025-07-16
+9FXO,CRYO-EM STRUCTURE OF LEISHMANIA MAJOR 80S RIBOSOME WITH A/P/E-SITE TRNA AND MRNA : LM32CS1C1 M2 OE MUTANT,2025-07-23
+9G06,Structure of 30S-IF1-IF3-mRNA-fMet-tRNA-GE81112A complex,2025-03-19
+9G5C,Assembly intermediate of human mitochondrial ribosome small subunit (State B),2025-04-23
+9G5D,Assembly intermediate of human mitochondrial ribosome small subunit (State C),2025-04-23
+9G5E,Translation-initiation state of human mitochondrial ribosome small subunit (State F),2025-04-23
+9GFT,"Structure of the HrpA-bound E. coli disome, Class I",2025-02-12
+9GHA,Fusidic acid-locked Escherichia coli 70S ribosome with Staphylococcus aureus EF-G and a tRNA in pe/E chimeric state (CHI),2025-03-26
+9GHC,Pre-release fusidic acid-locked Escherichia coli 70S ribosome with Staphylococus aureus EF-G and FusB (FusB-EF-G-70S),2025-03-26
+9GHD,Escherichia coli 70S ribosome in complex with Staphylococcus aureus FusB-EF-G (FusB-EF-G-70S*),2025-03-26
+9GHE,Staphylococcus aureus FusB bound to the small subunit of the Escherichia coli 70S ribosome (FusB-70S:SSU),2025-03-26
+9GHF,Staphylococcus aureus FusB bound to the large subunit of the Escherichia coli 70S ribosome (FusB-70S:LSU),2025-03-26
+9GHG,Staphylococcus aureus FusB bound to the small subunit of the S. aureus 70S ribosome (FusB-Sa70S:SSU),2025-03-26
+9GHH,Staphylococcus aureus FusB bound to the large subunit of the S. aureus 70S ribosome (FusB-Sa70S:LSU),2025-03-26
+9GMO,eIF6-bound pre-60S large ribosomal subunit incorporating mutant uL16,2024-10-02
+9H3Q,50S subunit precursor C-CP_YjgA_(L22)-~H61,2025-01-22
+9H3S,50S subunit precursor C-CP_YjgA_L22,2025-01-22
+9H91,Cryo-EM structure of the Vibrio natrigens 50S ribosomal subunit in complex with the proline-rich antimicrobial peptide Bac5(1-17).,2025-05-21
+9H9J,Complex 2 (BODY) 30S-IF1-IF3-tRNA-GE81112,2025-08-06
+9HA1,Pooled 50S subunit C_(L22)- precursor states supplemented with Api137 - Canonical PET exit Api137,2025-01-22
+9HA2,Pooled 50S subunit C_(L22)- precursor states supplemented with Api137 - Alternative PET exit Api137,2025-01-22
+9HA3,Pooled 50S subunit C_(L22)-~H61 precursor states supplemented with Api137,2025-01-22
+9HA4,Pooled 50S subunit C-CP_(L22)- precursor states supplemented with Api137,2025-01-29
+9HA5,Pooled 50S subunit C_L2 precursor states supplemented with Api137,2025-01-22
+9H3R,50S subunit precursor C-CP_YjgA_(L22)-,2025-01-22
+9GHB,Fusidic acid-locked Escherichia coli 70S ribosome with Staphylococcus aureus EF-G in post-translocational state (POST),2025-03-26
+9HA6,mature 50S subunit supplemented with Api137,2025-01-22
+9HA7,Pooled 50S subunit C-CP_(L22)-~H61 precursor states supplemented with Api137,2025-01-22
+9HAI,Pooled 50S subunit C-CP_L2-L28 precursor states supplemented with Api137,2025-01-22
+9HFM,Translation-initiation state of human mitochondrial ribosome small subunit (State D),2025-04-23
+9HFN,Translation-initiation state of human mitochondrial ribosome small subunit (State E),2025-04-23
+9HFO,Translation-initiation state of human mitochondrial ribosome small subunit (State G),2025-04-23
+9HL9,CRYO-EM STRUCTURE OF LEISHMANIA MAJOR 80S RIBOSOME WITH P/E-site tRNA AND mRNA : LM14Cs1H3 sKO STRAIN,2025-10-15
+9HM0,Translational activator Aep3 in complex with mRNA and the yeast mitochondrial ribosome,2025-12-17
+9I5T,50S subunit of P. gingivalis ribosome with Lefamulin,2025-08-20
+9I5X,Porphyromonas gingivalis 70S ribosome (W83 Strain),2025-08-20
+9J9H,High-resolution cryo-EM structure of the Plasmodium falciparum 80S ribosome bound to RACK1 and E-tRNA,2025-06-04
+9JNS,50S precursor - Erm complex (C-II),2025-10-29
+9JSR,50S precursor - Erm complex (C-I),2025-10-29
+9K0Z,EF-G2 bound 70S ribosome complex of M. smegmatis,2025-07-09
+9K10,EF-G2 bound 50S ribosome subunit complex of M. smegmatis,2025-07-09
+9MOR,Damaged 70S ribosome with PrfH bound,2025-02-05
+9MTP,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site Q230-N5-methylated Release Factor 1, and P-site fMEAAAKC-peptidyl-tRNAcys at 2.40A resolution",2025-06-18
+9MTQ,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site GGD-mutant Release Factor 1, and P-site fMEAAAKC-peptidyl-tRNAcys at 2.55A resolution",2025-06-18
+9MTR,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site GGS-mutant Release Factor 1, and P-site fMEAAAKC-peptidyl-tRNAcys at 2.80A resolution",2025-06-18
+9MTS,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site Q230-unmodified Release Factor 1, and P-site fMEAAAKC-peptidyl-tRNAcys at 2.70A resolution",2025-06-18
+9MTT,"Crystal structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site Q230-N5-methylated Release Factor 1, and P-site deacylated-tRNAcys at 2.60A resolution",2025-06-18
+9NJF,E. coli pre-elongation complex without an A-site tRNA with EQ2-YbiT in Non-hydrolytic 1/PtIM(a) conformation,2025-04-02
+9NL5,E. coli pre-elongation complex without an A-site tRNA with EQ2-EttA in Hydrolytic 1 conformation,2025-04-02
+9NL6,E. coli initiation complex with EQ2-YbiT in Non-hydrolytic 1/PtIM(a) conformation,2025-04-02
+9NL7,E. coli initiation complex with EQ2-YbiT in Non-hydrolytic 2/PtIM(b) conformation,2025-04-02
+9NLB,E. coli initiation complex with EQ2-EttA in Hydrolytic 2 conformation,2025-04-02
+9NLE,E. coli initiation complex with EQ2-EttA in Hydrolytic 1 conformation,2025-04-02
+9NLF,E. coli initiation complex with EQ2-YbiT in Hydrolytic 2/PtIM(a) conformation,2025-04-02
+9NLH,E.coli Initiation complex with YheS-EQ2,2025-04-02
+9NLJ,E.coli Initiation complex with Uup-EQ2,2025-04-02
+9NLQ,E. coli initiation complex with EQ2-YbiT in Hydrolytic 1/PtIM(a) conformation,2025-04-02
+9NLS,E. coli initiation complex with EQ2-YbiT in Intermediate/PtIM(b) conformation,2025-04-02
+9NO7,"Cryo-EM structure of the wild-type Thermus thermophilus 70S ribosome in complex with mRNA, A-site Q230-N5-methylated Release Factor 1, and P-site 2'-deoxy-A76-fMEAAAKC-peptidyl-tRNAcys at 2.13A resolution",2025-06-18
+9O17,Cryo-EM structure of Methanosarcina acetivorans 70S ribosome,2025-09-24
+9OU7,Methanosarcina acetivorans large (50S) subunit dimer,2025-09-24
+9P38,YsxC-GMPPNP treated 44.5SYsxC particles. Class 1.,2025-11-12
+9P72,In situ human P-E state 80S ribosome,2025-12-24
+9P76,In situ human eEF1A-A/T-P state 80S ribosome,2025-12-24
+9P7F,In situ HHT and CHX treated A-P state 80S ribosome,2025-12-24
+9P7G,In situ HHT and CHX treated A-P-Z state 80S ribosome,2025-12-24
+9P7H,In situ HHT and CHX treated human eEF1A-A/T-P state 80S ribosome,2025-12-24
+9P7I,In situ HHT and CHX treated human eEF1A-A/T-P-Z state 80S ribosome,2025-12-24
+9P7J,In situ HHT and CHX treated human P state 80S ribosome,2025-12-24
+9P7K,In situ human post eEF1A-A/T-P-E state 80S ribosome,2025-12-24
+9P7L,In situ human Post-eEF1A-AT-P state 80S ribosome,2025-12-24
+9P7N,In situ human Post-eEF1A-A/T-P-Z state 80S ribosome,2025-12-24
+9P7O,In situ human AT-P-Z state ribosome,2025-12-24
+9P7W,In situ human A-P state 80S ribosome,2025-12-24
+9P7X,In situ human A-P-Z state 80S ribosome,2025-12-24
+9P6Z,In situ human P-Z state 80S ribosome,2025-12-24
+9P7Y,In situ human A-P-E state 80S ribosome,2025-12-24
+9P8B,In situ human eEF1A-A/T-P-E state 80S ribosome,2025-12-24
+9P9I,In situ human unrotated hibernating without CCDC124 state 80S ribosome,2025-12-24
+9P9J,In situ human 60S ribosome,2025-12-24
+9P9K,In situ human 60S ribosome with EIF6,2025-12-24
+9PBE,In situ human 80S ribosome (composite map),2025-12-24
+9PKG,In situ human P state 80S ribosome,2025-12-24
+9PZG,Bacterial ribosomal 2'-O-methyltransferase RsmI in complex with the small ribosomal subunit,2025-09-24
+9QF4,Structure of P. furiosus 70S ribosome grown at 95 degC,2025-11-05
+9QF5,Structure of P. furiosus 70S ribosome grown at 102deg,2025-11-05
+9QF6,Structure of P. furiosus 70S ribosome in RsmB deleted strain,2025-11-05
+9R9O,Yeast 80S with nascent chain in complex with Ssb1-ADP in the S1 state,2025-12-24
+9R9P,Yeast 80S with nascent chain in complex with Ssb1-ADP in the S2 state,2025-12-24
+9RPV,Structure of the ZAK-bound human disome,2025-12-10
+9RTU,Structure of the 70S-EF-G(P610L)-GDP-Pi ribosome complex with tRNAs in hybrid state 1 (H1-EF-G(P610L)-GDP-Pi),2025-10-01
+9RTV,Structure of the 70S-EF-G(P610L)-GDP-Pi ribosome complex with tRNAs in hybrid state 2 (H2-EF-G(P610L)-GDP-Pi),2025-10-29
+9V1K,Cryo- EM structure of small subunit (head) of 75S ribosome with P- tRNA from Entamoeba histolytica,2025-10-08
+9YPG,"GTPBP1*GCP*Phe-tRNA*ribosome in the GTPase activation-like state, Structure III",2025-12-31
+9YPO,"GTPBP1*GCP*Phe-tRNA*ribosome in the open state, Structure IIa",2025-12-17
+9YPS,"GTPBP1*GCP*Phe-tRNA*ribosome in the open state, Structure IIb",2025-12-17
+9YPT,"GTPBP1*GCP*Phe-tRNA*ribosome in the open state, Structure IIc",2025-12-17
+9YPV,"GTPBP1*GCP*Phe-tRNA*ribosome in the open state, Structure IId",2025-12-17
+9YPW,"GTPBP1*GDP*Phe-tRNA*ribosome in the post-GTP hydrolysis state, Structure IV",2025-12-31
+9WNR,Structure of E.coli ribosome in complex with an engineered arrest peptide and trigger factor,2025-10-22
+9P8I,In situ HHT and CHX treated human P-Z state 80S ribosome,2025-12-24

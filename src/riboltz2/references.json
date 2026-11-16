@@ -1,0 +1,9 @@
+{
+ "human_disome": {"pdb": "7QVP", "organism": "Homo sapiens", "state": "disome", "resolution_A": "3.0"},
+ "human_80s": {"pdb": "6QZP", "organism": "Homo sapiens", "state": "80S", "resolution_A": "2.9"},
+ "human_40s": {"pdb": "7R4X", "organism": "Homo sapiens", "state": "40S", "resolution_A": "2.15"},
+ "yeast_disome": {"pdb": "6I7O", "organism": "Saccharomyces cerevisiae", "state": "disome", "resolution_A": "5.3"},
+ "yeast_80s": {"pdb": "6T4Q", "organism": "Saccharomyces cerevisiae", "state": "80S", "resolution_A": "2.6"},
+ "ecoli_disome": {"pdb": "7QG8+7QGH", "emdb": "EMD-13952", "path": "references/ecoli_disome_7QG8_7QGH.cif.gz", "template_id": "7QG8_7QGH", "organism": "Escherichia coli", "state": "disome", "resolution_A": "3.97/4.48"},
+ "ecoli_70s": {"pdb": "7K00", "organism": "Escherichia coli", "state": "70S", "resolution_A": "1.98"}
+}

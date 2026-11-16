@@ -1,0 +1,16 @@
+{
+ "jobs": [
+  {
+   "run_id": "custom_binder_on_us3",
+   "binder_sequence": "MSEQNNTEMTFQIQRIYTKDISFEAPNAPHVFQKDWKD",
+   "template_rcsb": "7R4X",
+   "anchor_uniprot": "P23396",
+   "anchor_contact_uniprot_residues": [
+    108,
+    116,
+    117,
+    148
+   ]
+  }
+ ]
+}
