@@ -563,12 +563,34 @@ def load_reference(cif_path, chain_table='auto'):
     return len(_7k00_all_coords)
 
 
+PDB_CHAIN_IDS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'
+
+
+def shorten_chain_ids(structure):
+    chains = list(structure[0].get_chains())
+    used = {c.id for c in chains if len(c.id) == 1}
+    free = [x for x in PDB_CHAIN_IDS if x not in used]
+    renamed = {}
+    for c in chains:
+        if len(c.id) > 1:
+            if not free:
+                raise ValueError('error=too_many_chains_for_pdb')
+            renamed[c.id] = free.pop(0)
+    for old, new in renamed.items():
+        structure[0][old].id = new
+    return renamed
+
+
 def extract_all_features(cif_path, uniprot_id, tmpdir, target_chain=None):
     parser_local = MMCIFParser(QUIET=True)
     try:
         structure = parser_local.get_structure('s', cif_path)
+        renamed = shorten_chain_ids(structure)
     except Exception as e:
         return {'error': f'parse_fail: {e}'}
+    original = {new: old for old, new in renamed.items()}
+    if target_chain is not None:
+        target_chain = renamed.get(target_chain, target_chain)
     if target_chain is None:
         uniprot_seq = UNIPROT_CACHE.get(uniprot_id)
         if uniprot_seq is None:
@@ -592,7 +614,7 @@ def extract_all_features(cif_path, uniprot_id, tmpdir, target_chain=None):
         return {'error': 'too_few_target_atoms'}
     cb_t = get_cb_coords(t_atoms)
     cb_r = get_cb_coords(r_atoms)
-    f = {'target_chain': target_chain, 'chain_identity': identity, 'n_chains': len(all_chains)}
+    f = {'target_chain': original.get(target_chain, target_chain), 'chain_identity': identity, 'n_chains': len(all_chains)}
     dt, dt_t, dt_r, hf = compute_delta_sasa(structure, target_chain, receptor_chains, tmpdir)
     f['delta_sasa_total'] = dt
     f['delta_sasa_target'] = dt_t
