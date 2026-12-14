@@ -114,6 +114,9 @@ python analysis/benchmark/score.py --help
 @article{ouyang2026riboltz2,
   title = {Predicting the structure of proteins on the ribosome with RiBoltz2},
   author = {Ouyang, Jonathan R. and Green, Rachel and Buskirk, Allen R.},
-  year = {2026}
+  journal = {bioRxiv},
+  year = {2026},
+  doi = {10.64898/2026.12.05.771587},
+  url = {https://www.biorxiv.org/content/10.64898/2026.12.05.771587v1}
 }
 ```
